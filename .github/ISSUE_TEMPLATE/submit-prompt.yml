@@ -1,0 +1,75 @@
+name: Submit a HappyWan Prompt
+description: Share a verified HappyWan or HappyWan Prime prompt with full creator credit.
+title: "[Prompt]: "
+labels: ["prompt-submission"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Short Title
+      placeholder: e.g., 45s One-Take Flower Shop Steadicam Walk
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: HappyWan Mode
+      options:
+        - text-to-video
+        - image-to-video
+        - first-last-frame
+        - reference-to-video
+        - edit-video
+        - extend-video
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - ecommerce
+        - cinematic
+        - animation
+        - scifi
+        - talking-head
+        - comedy-story
+        - vfx-action
+        - precision-edit
+    validations:
+      required: true
+  - type: input
+    id: author
+    attributes:
+      label: Creator Handle
+      placeholder: "@creator"
+    validations:
+      required: true
+  - type: input
+    id: source_url
+    attributes:
+      label: Original Public Post URL
+      placeholder: "https://x.com/creator/status/..."
+    validations:
+      required: true
+  - type: input
+    id: specs
+    attributes:
+      label: Duration, Resolution & Audio
+      placeholder: "e.g., 15s · 720p · 16:9 · Native Audio On"
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full Verbatim Prompt
+      description: Paste the complete, reproducible prompt text.
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Attribution Confirmation
+      options:
+        - label: This prompt was publicly shared by the credited creator (or is my own original work).
+          required: true

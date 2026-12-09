@@ -1,0 +1,46 @@
+# 45s Nature-Doc Continuous Take: Peregrine Falcon Market Dive
+> **45 秒自然纪录片风格游隼俯冲集市一镜到底**
+
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#falcon-market-dive)
+
+| Field | Value |
+|---|---|
+| **ID** | `falcon-market-dive` |
+| **Origin** | Community Creator (@AITutorZone) |
+| **Author / Credit** | [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957) |
+| **Mode** | `text-to-video` |
+| **Category** | `cinematic` |
+| **Duration / Aspect** | `45s` · `16:9` · `720p` |
+| **Native Audio** | `On (0 extra cr)` |
+| **Language** | `en` |
+| **Published** | `2026-12-06` |
+| **Tags** | `nature-doc`, `one-take`, `aerial`, `45s` |
+
+## Full Verbatim Prompt
+
+```text
+FORMAT: 45-second single continuous take, no cuts, 16:9, photorealistic live-action nature-documentary cinematography mixed with FPV drone footage. One unbroken camera move from start to end.
+
+SUBJECT: a dark, almost black peregrine falcon with slate-grey wings, a pale speckled chest, yellow feet and a sharp yellow eye-ring. The same bird in every second, same markings, same size.
+
+SETTING: a fictional modern desert city at sunrise: glass skyscrapers, a dense old market quarter below with fabric awnings and hanging lanterns, and the desert horizon glowing orange.
+
+[00:00–00:06] Extreme macro of the falcon's eye as it perches on the steel edge of a skyscraper rooftop, 300 meters up. Its eye reflects the sunrise. Wind ruffles the tiny feathers. The camera slowly pulls back to reveal the bird, the ledge and the vertical drop below.
+[00:06–00:12] The falcon leans forward and drops off the ledge. The camera falls with it, staying one meter behind its tail.
+[00:12–00:22] The falcon folds its wings into a teardrop shape and dives vertically down between two glass towers. The camera stays locked on it, accelerating. The towers' mirrored windows streak past, reflecting the bird and the orange sky. Speed lines of dust and light.
+[00:22–00:30] Ten meters above the street, the falcon opens its wings and pulls out of the dive into level flight, skimming over the market quarter. It weaves through colorful fabric awnings and strings of lanterns. People below look up and duck, a vendor drops a basket of oranges, pigeons scatter.
+[00:30–00:38] It rises along a sunlit stone tower, spiraling upward. The camera orbits with it as the whole city and desert open up below.
+[00:38–00:45] On a rooftop terrace, a falconer in a dark leather jacket raises a thick leather glove. The falcon lands on it with wings spread wide, then folds them. The camera pushes in until the falcon's eye fills the frame again, matching the first shot.
+
+CAMERA: one unbroken move with realistic FPV drone inertia, motion blur at high speed, natural stabilization, no cuts, no teleporting, no speed ramps that break physics.
+
+AUDIO: high-altitude wind, the falcon's sharp cry at 00:05, a rising roar of wind during the dive, glass towers whooshing past, the market's sounds (voices, clanging, pigeons flapping) fading in and out with Doppler, wind settling, a leather glove creak and feathers rustling on the landing. No music, no voiceover.
+
+AVOID: cuts, changing bird species or color, extra wings, morphing feathers, a cartoon look, text, logos, watermarks.
+```
+
+---
+
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#falcon-market-dive)
+- **Original Post / Credit:** [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957)
+- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
