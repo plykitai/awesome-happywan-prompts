@@ -8,7 +8,7 @@
 | **ID** | `plykit-precision-edit-wardrobe-swap` |
 | **Origin** | Plykit Lab Verified Recipe |
 | **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap) |
+| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-precision-edit-wardrobe-swap&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts) |
 | **Mode** | `edit-video` |
 | **Category** | `precision-edit` |
 | **Duration / Aspect** | `6s` · `adaptive` · `720p` |
@@ -32,5 +32,5 @@ Precision edit on @Video1 using @Image1 (matte terracotta waxed-canvas utility j
 ---
 
 - **Try interactively on Plykit:** [Run HappyWan (edit-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-precision-edit-wardrobe-swap&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap)
+- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-precision-edit-wardrobe-swap&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

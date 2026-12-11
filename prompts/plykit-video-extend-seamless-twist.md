@@ -8,7 +8,7 @@
 | **ID** | `plykit-video-extend-seamless-twist` |
 | **Origin** | Plykit Lab Verified Recipe |
 | **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist) |
+| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-video-extend-seamless-twist&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts) |
 | **Mode** | `extend-video` |
 | **Category** | `precision-edit` |
 | **Duration / Aspect** | `10s` · `adaptive` · `720p` |
@@ -32,5 +32,5 @@ Continuing seamlessly with zero cut or lighting jump from the exact final frame 
 ---
 
 - **Try interactively on Plykit:** [Run HappyWan (extend-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-video-extend-seamless-twist&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist)
+- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-video-extend-seamless-twist&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

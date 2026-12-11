@@ -8,7 +8,7 @@
 | **ID** | `plykit-interrogation-dry-silence` |
 | **Origin** | Plykit Lab Verified Recipe |
 | **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence) |
+| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
 | **Duration / Aspect** | `11s` · `16:9` · `720p` |
@@ -36,5 +36,5 @@ Single continuous 11-second locked-to-slow-push 50mm Panavision 35mm film shot f
 ---
 
 - **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence)
+- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

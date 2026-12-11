@@ -8,7 +8,7 @@
 | **ID** | `plykit-flf-day-to-night-architecture` |
 | **Origin** | Plykit Lab Verified Recipe |
 | **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture) |
+| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-flf-day-to-night-architecture&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts) |
 | **Mode** | `first-last-frame` |
 | **Category** | `cinematic` |
 | **Duration / Aspect** | `8s` · `16:9` · `720p` |
@@ -32,5 +32,5 @@ Smooth 8-second architectural time-lapse seamlessly bridging the sunlit midday s
 ---
 
 - **Try interactively on Plykit:** [Run HappyWan (first-last-frame) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-flf-day-to-night-architecture&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture)
+- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-flf-day-to-night-architecture&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
