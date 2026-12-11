@@ -1,12 +1,13 @@
 # 10s Crimson-Haired Anime Character Action Scene
 > **10 秒红发二次元角色「午夜烈焰」动画打戏**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#midnight-flame)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `midnight-flame` |
 | **Origin** | Community Creator (@maell55) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@maell55](https://x.com/maell55/status/2130120520104284583) |
 | **Mode** | `text-to-video` |
 | **Category** | `animation` |
@@ -36,6 +37,6 @@ Kaen Ignis — 10-Second Anime Scene: “Midnight Flame”**
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#midnight-flame)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@maell55](https://x.com/maell55/status/2130120520104284583)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

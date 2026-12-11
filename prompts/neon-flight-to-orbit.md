@@ -1,12 +1,13 @@
 # 45s Cyberpunk Future Shanghai Roof-Dive to Orbit
 > **45 秒赛博朋克未来上海天台纵跃冲向近地轨道**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `neon-flight-to-orbit` |
 | **Origin** | Community Creator (@shitunote) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@shitunote](https://x.com/shitunote/status/2129118308989616544) |
 | **Mode** | `text-to-video` |
 | **Category** | `scifi` |
@@ -32,6 +33,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#neon-flight-to-orbit)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@shitunote](https://x.com/shitunote/status/2129118308989616544)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

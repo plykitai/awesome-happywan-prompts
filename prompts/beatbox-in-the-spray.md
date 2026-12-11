@@ -1,12 +1,13 @@
 # 31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)
 > **31 秒严格卡点 @Audio1 节拍的超现实口技 MV**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `beatbox-in-the-spray` |
 | **Origin** | Community Creator (@minmin_4410) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@minmin_4410](https://x.com/minmin_4410/status/2130105660063060086) |
 | **Mode** | `reference-to-video` |
 | **Category** | `cinematic` |
@@ -15,6 +16,10 @@
 | **Language** | `ja` |
 | **Published** | `2026-12-08` |
 | **Tags** | `bgm-sync`, `audio-ref`, `ja`, `music-video` |
+
+## Visual Keyframe Poster
+
+[![31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)](../assets/posters/beatbox-in-the-spray.webp)](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -38,6 +43,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#beatbox-in-the-spray)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@minmin_4410](https://x.com/minmin_4410/status/2130105660063060086)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

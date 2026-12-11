@@ -1,12 +1,13 @@
 # 24s Continuous-Take Brownstone Street Jogging Tracking Shot
 > **24 秒街区红砖屋长镜头跟拍晨跑（参考图绑定）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `jogging-past-the-brownstones` |
 | **Origin** | Community Creator (@Timmysofine) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@Timmysofine](https://x.com/Timmysofine/status/2130077632926548439) |
 | **Mode** | `reference-to-video` |
 | **Category** | `cinematic` |
@@ -24,6 +25,6 @@ A cinematic tracking shot in one continuous take, no cuts. The young woman in th
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#jogging-past-the-brownstones)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@Timmysofine](https://x.com/Timmysofine/status/2130077632926548439)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -1,12 +1,13 @@
 # 45s Vertical 9:16 High-Altitude Glacier Snowboard Action
 > **45 秒 9:16 竖屏高海拔冰川极限单板速降动作大片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#alpine-ski-run)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `alpine-ski-run` |
 | **Origin** | Community Creator (@wquguru) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@wquguru](https://x.com/wquguru/status/2129784212362264751) |
 | **Mode** | `text-to-video` |
 | **Category** | `vfx-action` |
@@ -15,6 +16,10 @@
 | **Language** | `zh` |
 | **Published** | `2026-12-07` |
 | **Tags** | `snowboard`, `vertical-9-16`, `zh`, `45s` |
+
+## Visual Keyframe Poster
+
+[![45s Vertical 9:16 High-Altitude Glacier Snowboard Action](../assets/posters/alpine-ski-run.webp)](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -57,6 +62,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#alpine-ski-run)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@wquguru](https://x.com/wquguru/status/2129784212362264751)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

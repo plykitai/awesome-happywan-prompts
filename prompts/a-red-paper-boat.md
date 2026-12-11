@@ -1,12 +1,13 @@
 # 45s Ground-Level Documentary One-Take Following a Red Paper Boat
 > **45 秒贴地纪实一镜到底追踪红色纸船漂流**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#a-red-paper-boat)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=a-red-paper-boat&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `a-red-paper-boat` |
 | **Origin** | Community Creator (@morphedai) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@morphedai](https://x.com/morphedai/status/2129986368831197639) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -49,6 +50,6 @@ CONSTRAINTS: no cuts, no music, no text on screen, no logos or brand marks.
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#a-red-paper-boat)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=a-red-paper-boat&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@morphedai](https://x.com/morphedai/status/2129986368831197639)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

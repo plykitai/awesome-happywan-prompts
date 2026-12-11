@@ -1,12 +1,13 @@
 # 45s Dark Fantasy Frost God Widescreen Action Sequence
 > **45 秒暗黑奇幻冰霜战神宽银幕史诗打斗**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#frost-god)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `frost-god` |
 | **Origin** | Community Creator (@bmx_ai13) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@bmx_ai13](https://x.com/bmx_ai13/status/2129209861837902157) |
 | **Mode** | `text-to-video` |
 | **Category** | `scifi` |
@@ -194,6 +195,6 @@ Avoid character morphing, inconsistent armor, changing weapons, duplicated limbs
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#frost-god)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@bmx_ai13](https://x.com/bmx_ai13/status/2129209861837902157)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

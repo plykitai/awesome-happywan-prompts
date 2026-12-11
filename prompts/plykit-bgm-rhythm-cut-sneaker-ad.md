@@ -1,12 +1,13 @@
 # 12s Audio-Synced Sneaker Launch Cut Locked to @Audio1 BGM (R2V)
 > **12 秒运动鞋发布卡点广告（时长严锁 @Audio1 节拍）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-bgm-rhythm-cut-sneaker-ad)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-bgm-rhythm-cut-sneaker-ad&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-bgm-rhythm-cut-sneaker-ad` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-bgm-rhythm-cut-sneaker-ad) |
 | **Mode** | `reference-to-video` |
 | **Category** | `ecommerce` |
@@ -30,6 +31,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-bgm-rhythm-cut-sneaker-ad)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-bgm-rhythm-cut-sneaker-ad&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-bgm-rhythm-cut-sneaker-ad)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

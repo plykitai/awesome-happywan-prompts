@@ -1,12 +1,13 @@
 # 45s Intercut Comedy: 1970s TV Weather Studio vs. Woollen World
 > **45 秒双世界交叉剪辑：70 年代复古天气预报与羊毛定格世界**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-woollen-forecast)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `the-woollen-forecast` |
 | **Origin** | Community Creator (@ailker) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@ailker](https://x.com/ailker/status/2129702325921173649) |
 | **Mode** | `text-to-video` |
 | **Category** | `animation` |
@@ -35,6 +36,6 @@ Sound: no background score. Studio room tone and the Presenter's cheerful Englis
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-woollen-forecast)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@ailker](https://x.com/ailker/status/2129702325921173649)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

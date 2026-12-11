@@ -1,12 +1,13 @@
 # 1971 Panavision 35mm American Crime Thriller Car Chase
 > **1971 年 35mm 变形宽银幕美式警匪追车戏**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#seventies-car-chase)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=seventies-car-chase&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `seventies-car-chase` |
 | **Origin** | Community Creator (@SyntaxDiffusion) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@SyntaxDiffusion](https://x.com/SyntaxDiffusion/status/2129428896974340323) |
 | **Mode** | `text-to-video` |
 | **Category** | `vfx-action` |
@@ -15,6 +16,10 @@
 | **Language** | `en` |
 | **Published** | `2026-12-06` |
 | **Tags** | `1970s-film`, `car-chase`, `anamorphic`, `45s` |
+
+## Visual Keyframe Poster
+
+[![1971 Panavision 35mm American Crime Thriller Car Chase](../assets/posters/seventies-car-chase.webp)](https://plykit.ai/happy-wan/prompts?prompt=seventies-car-chase&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -32,6 +37,6 @@ Shot 4: On a dusty road at the edge of the city the black sedan overshoots a cor
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#seventies-car-chase)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=seventies-car-chase&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@SyntaxDiffusion](https://x.com/SyntaxDiffusion/status/2129428896974340323)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

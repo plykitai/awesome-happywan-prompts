@@ -1,12 +1,13 @@
 # Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City
 > **黑白城市中的涂鸦潮玩少年 3D 动画短片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#graffiti-kid)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `graffiti-kid` |
 | **Origin** | Community Creator (@hellorob) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@hellorob](https://x.com/hellorob/status/2129413632870216115) |
 | **Mode** | `reference-to-video` |
 | **Category** | `animation` |
@@ -15,6 +16,10 @@
 | **Language** | `en` |
 | **Published** | `2026-12-06` |
 | **Tags** | `3d-animation`, `stylized`, `color-pop`, `45s` |
+
+## Visual Keyframe Poster
+
+[![Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City](../assets/posters/graffiti-kid.webp)](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -66,6 +71,6 @@ AUDIO: The fullest groove so far, with a rubbery pop and a brass stab on the mai
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#graffiti-kid)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@hellorob](https://x.com/hellorob/status/2129413632870216115)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

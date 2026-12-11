@@ -1,12 +1,13 @@
 # 36s New York Disaster Trailer Using Reference Anchor
 > **36 秒纽约末日风暴好莱坞预告片（参考图绑定）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#last-storm)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `last-storm` |
 | **Origin** | Community Creator (@Stellakjbk) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@Stellakjbk](https://x.com/Stellakjbk/status/2129566862677872762) |
 | **Mode** | `reference-to-video` |
 | **Category** | `vfx-action` |
@@ -304,6 +305,6 @@ Absolutely no recognizable AI-generated visual characteristics.
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#last-storm)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@Stellakjbk](https://x.com/Stellakjbk/status/2129566862677872762)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

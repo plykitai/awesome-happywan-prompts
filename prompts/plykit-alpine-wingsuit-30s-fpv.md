@@ -1,12 +1,13 @@
 # 30s/45s Zero-Cut Alpine Wingsuit FPV Chase (T2V)
 > **30/45 秒阿尔卑斯冰川翼装一镜到底 FPV（文生视频）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-alpine-wingsuit-30s-fpv)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-alpine-wingsuit-30s-fpv&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-alpine-wingsuit-30s-fpv` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-alpine-wingsuit-30s-fpv) |
 | **Mode** | `text-to-video` |
 | **Category** | `vfx-action` |
@@ -16,6 +17,10 @@
 | **Published** | `2026-12-09` |
 | **Tags** | `fpv`, `one-take`, `30s-45s`, `acoustic-shift` |
 | **Plykit Credit Quote** | 2,160 credits (Standard 30s 720p) · Prototype 10s 480p = 360 credits |
+
+## Visual Keyframe Poster
+
+[![30s/45s Zero-Cut Alpine Wingsuit FPV Chase (T2V)](../assets/posters/plykit-alpine-wingsuit-30s-fpv.webp)](https://plykit.ai/happy-wan/prompts?prompt=plykit-alpine-wingsuit-30s-fpv&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Production Notes / 实战要点
 
@@ -30,6 +35,6 @@ Single continuous 30-second IMAX 65mm 14mm wide-angle FPV chase shot, zero cuts,
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-alpine-wingsuit-30s-fpv)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-alpine-wingsuit-30s-fpv&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-alpine-wingsuit-30s-fpv)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

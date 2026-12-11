@@ -1,12 +1,13 @@
 # 15s SaaS Product Founder Talking-Head Demo with @Audio1 Voice Lock (R2V)
 > **15 秒创始人出镜产品口播 + 声线参考锁定（多参考生视频）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-bilingual-founder-explainer)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-bilingual-founder-explainer&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-bilingual-founder-explainer` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-bilingual-founder-explainer) |
 | **Mode** | `reference-to-video` |
 | **Category** | `talking-head` |
@@ -30,6 +31,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-bilingual-founder-explainer)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-bilingual-founder-explainer&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-bilingual-founder-explainer)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

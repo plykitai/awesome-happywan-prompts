@@ -1,12 +1,13 @@
 # 45s Character-Sheet Locked Fantasy Sequence (NEFRA)
 > **45 秒设定集三视图锁定角色奇幻动画短片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `golden-dragon-sheet` |
 | **Origin** | Community Creator (@Mayz1169) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@Mayz1169](https://x.com/Mayz1169/status/2129514196308246939) |
 | **Mode** | `reference-to-video` |
 | **Category** | `animation` |
@@ -46,6 +47,6 @@ Style: epic fantasy RPG × desert mythology × AAA game-CG, the desolate grandeu
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#golden-dragon-sheet)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@Mayz1169](https://x.com/Mayz1169/status/2129514196308246939)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

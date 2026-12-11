@@ -1,12 +1,13 @@
 # First/Last Frame Day-to-Dusk Architectural Hyperlapse (8s FLF)
 > **首尾帧建筑白昼至蓝调时刻延时过渡（8 秒首尾帧）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-flf-day-to-night-architecture&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-flf-day-to-night-architecture` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture) |
 | **Mode** | `first-last-frame` |
 | **Category** | `cinematic` |
@@ -30,6 +31,6 @@ Smooth 8-second architectural time-lapse seamlessly bridging the sunlit midday s
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (first-last-frame) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture)
+- **Try interactively on Plykit:** [Run HappyWan (first-last-frame) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-flf-day-to-night-architecture&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-flf-day-to-night-architecture)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

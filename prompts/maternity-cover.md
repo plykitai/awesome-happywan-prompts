@@ -1,12 +1,13 @@
 # 45s Police Interview Comedy with Character Reference Lock
 > **45 秒警局审讯室双人喜剧（参考图锁定角色）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#maternity-cover)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=maternity-cover&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `maternity-cover` |
 | **Origin** | Community Creator (@TheRogueA1) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@TheRogueA1](https://x.com/TheRogueA1/status/2130048131639488541) |
 | **Mode** | `reference-to-video` |
 | **Category** | `comedy-story` |
@@ -56,6 +57,6 @@ extra people, uniformed officers, characters swapping seats, faces changing betw
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#maternity-cover)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=maternity-cover&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@TheRogueA1](https://x.com/TheRogueA1/status/2130048131639488541)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

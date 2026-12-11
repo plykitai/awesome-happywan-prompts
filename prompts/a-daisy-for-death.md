@@ -1,12 +1,13 @@
 # 15s 4-Shot Golden-Backlight Hospital Garden Drama
 > **15 秒 4 镜黄昏逆光医院花园剧情片（剧本格式）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#a-daisy-for-death)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `a-daisy-for-death` |
 | **Origin** | Community Creator (@PJaccetturo) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@PJaccetturo](https://x.com/PJaccetturo/status/2129977593625784754) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -53,6 +54,6 @@ STRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation 
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#a-daisy-for-death)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@PJaccetturo](https://x.com/PJaccetturo/status/2129977593625784754)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -1,12 +1,13 @@
 # 45s 3-Reference Sony FX3 Documentary Violin Music Video
 > **45 秒三图参考索尼 FX3 纪实小提琴巡演 MV**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#violin-on-tour)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `violin-on-tour` |
 | **Origin** | Community Creator (@CrazyKaomei) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@CrazyKaomei](https://x.com/CrazyKaomei/status/2129211787186937898) |
 | **Mode** | `reference-to-video` |
 | **Category** | `cinematic` |
@@ -15,6 +16,10 @@
 | **Language** | `en` |
 | **Published** | `2026-12-05` |
 | **Tags** | `3-ref`, `music-video`, `documentary`, `45s` |
+
+## Visual Keyframe Poster
+
+[![45s 3-Reference Sony FX3 Documentary Violin Music Video](../assets/posters/violin-on-tour.webp)](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -38,6 +43,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#violin-on-tour)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@CrazyKaomei](https://x.com/CrazyKaomei/status/2129211787186937898)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

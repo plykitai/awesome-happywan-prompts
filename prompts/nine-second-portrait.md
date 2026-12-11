@@ -1,12 +1,13 @@
 # 9s Frame-Exact 9:16 Extreme Close-Up Portrait Micro-Acting
 > **9 秒帧级精确 9:16 竖屏极近人像微表情一镜到底**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#nine-second-portrait)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=nine-second-portrait&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `nine-second-portrait` |
 | **Origin** | Community Creator (@leaf_sanren) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@leaf_sanren](https://x.com/leaf_sanren/status/2129534312806810063) |
 | **Mode** | `text-to-video` |
 | **Category** | `talking-head` |
@@ -16,6 +17,10 @@
 | **Published** | `2026-12-06` |
 | **Tags** | `portrait`, `micro-expression`, `9-16`, `zh` |
 
+## Visual Keyframe Poster
+
+[![9s Frame-Exact 9:16 Extreme Close-Up Portrait Micro-Acting](../assets/posters/nine-second-portrait.webp)](https://plykit.ai/happy-wan/prompts?prompt=nine-second-portrait&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+
 ## Full Verbatim Prompt
 
 ```text
@@ -24,6 +29,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#nine-second-portrait)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=nine-second-portrait&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@leaf_sanren](https://x.com/leaf_sanren/status/2129534312806810063)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

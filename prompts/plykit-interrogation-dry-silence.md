@@ -1,12 +1,13 @@
 # 1970s Interrogation Room: Coin Pin & 1.5s Dead Silence (11s T2V)
 > **1970 年代审讯室：旋币拍停与 1.5 秒绝对死寂（11 秒文生视频）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-interrogation-dry-silence` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -16,6 +17,10 @@
 | **Published** | `2026-12-09` |
 | **Tags** | `dialogue`, `lip-sync`, `dead-silence`, `35mm-film` |
 | **Plykit Credit Quote** | 792 credits (Standard 11s 720p) · 396 credits at 480p |
+
+## Visual Keyframe Poster
+
+[![1970s Interrogation Room: Coin Pin & 1.5s Dead Silence (11s T2V)](../assets/posters/plykit-interrogation-dry-silence.webp)](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Production Notes / 实战要点
 
@@ -30,6 +35,6 @@ Single continuous 11-second locked-to-slow-push 50mm Panavision 35mm film shot f
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-interrogation-dry-silence&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-interrogation-dry-silence)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

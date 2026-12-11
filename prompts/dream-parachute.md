@@ -1,12 +1,13 @@
 # 45s Surreal Living-Room-to-Skydiving Dream Sequence (Turkish)
 > **45 秒客厅惊醒至跳伞超现实梦境（土耳其语提示词）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#dream-parachute)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `dream-parachute` |
 | **Origin** | Community Creator (@ozansihay) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@ozansihay](https://x.com/ozansihay/status/2129667644642963519) |
 | **Mode** | `text-to-video` |
 | **Category** | `comedy-story` |
@@ -30,6 +31,6 @@ Konuşma yok. 45 saniye, bol kamera hareketli ve dinamik olsun.
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#dream-parachute)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@ozansihay](https://x.com/ozansihay/status/2129667644642963519)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

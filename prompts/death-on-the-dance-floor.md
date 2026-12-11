@@ -1,12 +1,13 @@
 # 14s 4-Shot Garden Wedding Night Scene (Script-Format Prompt)
 > **14 秒 4 镜花园夜宴舞池（好莱坞剧本格式提示词）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `death-on-the-dance-floor` |
 | **Origin** | Community Creator (@PJaccetturo) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@PJaccetturo](https://x.com/PJaccetturo/status/2129977597060960366) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -47,6 +48,6 @@ STRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background fa
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#death-on-the-dance-floor)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@PJaccetturo](https://x.com/PJaccetturo/status/2129977597060960366)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

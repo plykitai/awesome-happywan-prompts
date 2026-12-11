@@ -1,12 +1,13 @@
 # 15s Vertical 9:16 Handheld 5-Shot Barbershop Short
 > **15 秒 9:16 竖屏手持 5 镜理发店婚礼前夕短片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `the-day-before-the-wedding` |
 | **Origin** | Community Creator (@morphedai) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@morphedai](https://x.com/morphedai/status/2129983974374298028) |
 | **Mode** | `text-to-video` |
 | **Category** | `comedy-story` |
@@ -39,6 +40,6 @@ CONSTRAINTS: no music, no narration, no text on screen, no logos or brand marks.
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-day-before-the-wedding)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@morphedai](https://x.com/morphedai/status/2129983974374298028)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

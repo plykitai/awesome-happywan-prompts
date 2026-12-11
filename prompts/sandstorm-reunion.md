@@ -1,12 +1,13 @@
 # 25s Sandstorm Action Drama: Vault & Glaive Reactor Strike
 > **25 秒沙暴废土动作戏：翻越栏杆长戟掷击反应堆**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#sandstorm-reunion)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `sandstorm-reunion` |
 | **Origin** | Community Creator (@purrdoom) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@purrdoom](https://x.com/purrdoom/status/2129330451081056282) |
 | **Mode** | `text-to-video` |
 | **Category** | `scifi` |
@@ -24,6 +25,6 @@ Sandstorm action drama. A focused woman vaults a railing, drops out of grabbing 
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#sandstorm-reunion)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@purrdoom](https://x.com/purrdoom/status/2129330451081056282)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -114,9 +114,9 @@ def main() -> int:
     if not assets_dir.exists():
         errors.append("Missing assets/ directory")
     else:
-        for asset in assets_dir.glob("*"):
+        for asset in assets_dir.rglob("*"):
             if asset.is_file() and asset.stat().st_size > MAX_ASSET_BYTES:
-                errors.append(f"Asset too large (>300KB): {asset.name} ({asset.stat().st_size} bytes)")
+                errors.append(f"Asset too large (>300KB): {asset.relative_to(ROOT)} ({asset.stat().st_size} bytes)")
 
     # Scan all text files for forbidden competitor domains, missing UTMs, or leaked local paths
     text_exts = {".md", ".json", ".yml", ".yaml", ".py"}
@@ -147,6 +147,7 @@ def main() -> int:
         "LICENSE",
         "CONTRIBUTING.md",
         "skill/SKILL.md",
+        "skills/happywan-prompts/SKILL.md",
         "guides/01-five-modes-and-specs.md",
         "guides/02-45s-three-beat-pacing.md",
         "guides/03-audio-lipsync-and-bgm.md",

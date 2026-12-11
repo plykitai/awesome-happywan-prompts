@@ -36,8 +36,16 @@ def truncate_oneline(text: str, limit: int = 110) -> str:
     return clean if len(clean) <= limit else clean[: limit - 1].rstrip() + "…"
 
 
+def build_plykit_url(entry: dict, *, zh: bool = False, utm: str = UTM_README) -> str:
+    base = "https://plykit.ai/zh/happy-wan/prompts" if zh else "https://plykit.ai/happy-wan/prompts"
+    if entry.get("site_ready"):
+        return f"{base}?prompt={entry['id']}&{utm}"
+    return f"{base}?{utm}"
+
+
 def render_prompt_file(entry: dict) -> str:
-    run_url = f"https://plykit.ai/happy-wan/prompts?{UTM_PROMPT}#{entry['id']}"
+    run_url = build_plykit_url(entry, zh=False, utm=UTM_PROMPT)
+    site_status = "Live in Plykit Gallery (`?prompt=` deep-link)" if entry.get("site_ready") else "Community Text Recipe (paste into Plykit HappyWan Studio)"
     origin_badge = "Plykit Lab Verified Recipe" if entry["origin"] == "plykit-lab" else f"Community Creator ({entry['author']})"
     lines = [
         f"# {entry['title_en']}",
@@ -49,6 +57,7 @@ def render_prompt_file(entry: dict) -> str:
         "|---|---|",
         f"| **ID** | `{entry['id']}` |",
         f"| **Origin** | {origin_badge} |",
+        f"| **Gallery Status** | {site_status} |",
         f"| **Author / Credit** | [{entry['author']}]({entry['source_url']}) |",
         f"| **Mode** | `{entry['mode']}` |",
         f"| **Category** | `{entry['category']}` |",
@@ -63,10 +72,11 @@ def render_prompt_file(entry: dict) -> str:
     lines.append("")
 
     if entry.get("preview_asset"):
+        heading = "## Plykit Lab Verified Frame Strip" if entry["origin"] == "plykit-lab" and "posters/" not in entry["preview_asset"] else "## Visual Keyframe Poster"
         lines.extend([
-            "## Plykit Lab Verified Frame Strip",
+            heading,
             "",
-            f"![{entry['title_en']}](../{entry['preview_asset']})",
+            f"[![{entry['title_en']}](../{entry['preview_asset']})]({run_url})",
             "",
         ])
 
@@ -138,7 +148,7 @@ def render_readme_en(data: dict) -> str:
         f"- **{total} verified full prompts** in [`prompts/`](prompts/) and machine-readable [`data/prompts.json`](data/prompts.json) (**{lab_count} Plykit Lab production recipes** + **{comm_count} verified community creator prompts**)",
         "- **100% creator-credited**: every community prompt links straight to the creator's original public post with a 24h takedown SLA",
         "- **Truth-synced parameters**: all 5 modes, 70-reference caps, dialogue ceilings, and Standard vs. Prime credit quotes verified against official fal.ai OpenAPI schemas",
-        f"- **Latest update ({updated}):** Launched v1 with {lab_count} Plykit Lab original recipes (including verified I2V & 3-Ref renders), {comm_count} creator-published prompts, 4 deep guides, and `skill/SKILL.md`",
+        f"- **Latest update ({updated}):** Added visual posters (`assets/posters/`), unified `?prompt=<id>` gallery links for all 24 live site recipes (0 broken `#id` anchors on the 26 community text recipes), and standardized Agent Skill path at `skills/happywan-prompts/SKILL.md`",
         "",
         "---",
         "",
@@ -166,13 +176,13 @@ def render_readme_en(data: dict) -> str:
         "",
         "All strips below are **100% original renders generated in Plykit Lab** on Alibaba HappyWan — showing real frame progression, typography lock, and exact credit quotes:",
         "",
-        f"### 1. Luxury Perfume Typography Lock — `I2V` · `5s` · `480p` · `180 credits` ([Prompt](prompts/plykit-solstice-perfume-i2v.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?{UTM_README}#plykit-solstice-perfume-i2v))",
+        f"### 1. Luxury Perfume Typography Lock — `I2V` · `5s` · `480p` · `180 credits` ([Prompt](prompts/plykit-solstice-perfume-i2v.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?prompt=plykit-solstice-perfume-i2v&{UTM_README}))",
         "![Plykit Lab HappyWan I2V Typography Lock](assets/plykit-lab-perfume-i2v.webp)",
         "",
-        f"### 2. 3-Shot Luxury Commercial Speed-Ramp — `R2V` · `10s` · `480p` · `360 credits` ([Prompt](prompts/plykit-solstice-perfume-r2v-montage.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?{UTM_README}#plykit-solstice-perfume-r2v-montage))",
+        f"### 2. 3-Shot Luxury Commercial Speed-Ramp — `R2V` · `10s` · `480p` · `360 credits` ([Prompt](prompts/plykit-solstice-perfume-r2v-montage.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?prompt=plykit-solstice-perfume-r2v-montage&{UTM_README}))",
         "![Plykit Lab HappyWan R2V 3-Shot Montage](assets/plykit-lab-t2.webp)",
         "",
-        f"### 3. 3-Reference Salt Flats Jet Streamliner — `R2V` · `10s` · `480p` · `360 credits` ([Prompt](prompts/plykit-saltflats-3ref-streamliner.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?{UTM_README}#plykit-saltflats-3ref-streamliner))",
+        f"### 3. 3-Reference Salt Flats Jet Streamliner — `R2V` · `10s` · `480p` · `360 credits` ([Prompt](prompts/plykit-saltflats-3ref-streamliner.md) · [Try on Plykit](https://plykit.ai/happy-wan/prompts?prompt=plykit-saltflats-3ref-streamliner&{UTM_README}))",
         "![Plykit Lab HappyWan 3-Reference Multi-Modal](assets/plykit-lab-t3.webp)",
         "",
         f"<a href=\"https://plykit.ai/happy-wan?{UTM_README}\"><img src=\"assets/plykit-happywan-workbench.webp\" alt=\"Run Alibaba HappyWan and HappyWan Prime across all 5 endpoints on Plykit\" width=\"100%\" /></a>",
@@ -213,7 +223,7 @@ def render_readme_en(data: dict) -> str:
         "npx skills add plykitai/awesome-happywan-prompts",
         "```",
         "",
-        "Or copy [`skill/SKILL.md`](skill/SKILL.md) directly into your agent's skills directory. Structured data for programmatic pipelines is available in [`data/prompts.json`](data/prompts.json).",
+        "Or copy [`skills/happywan-prompts/SKILL.md`](skills/happywan-prompts/SKILL.md) (legacy alias [`skill/SKILL.md`](skill/SKILL.md)) directly into your agent's skills directory. Structured data for programmatic pipelines is available in [`data/prompts.json`](data/prompts.json).",
         "",
         "---",
         "",
@@ -235,9 +245,11 @@ def render_readme_en(data: dict) -> str:
             badge = "🧪 **Plykit Lab**" if e["origin"] == "plykit-lab" else f"[{e['author']}]({e['source_url']})"
             snippet = truncate_oneline(e["prompt"], 95)
             specs = f"`{e['mode']}` · `{e['duration_sec']}s` · `{e.get('aspect', '16:9')}`"
-            run_url = f"https://plykit.ai/happy-wan/prompts?{UTM_README}#{e['id']}"
+            run_url = build_plykit_url(e, zh=False, utm=UTM_README)
+            run_label = "▶ Watch & Run" if e.get("site_ready") else "Try in Studio →"
+            thumb = f"<br><a href=\"{run_url}\"><img src=\"{e['preview_asset']}\" width=\"160\" alt=\"{e['title_en']}\" /></a>" if e.get("preview_asset") else ""
             parts.append(
-                f"| **[{e['title_en']}](prompts/{e['id']}.md)**<br><sub>{snippet}</sub> | {specs} | {badge} | [Prompt](prompts/{e['id']}.md) · [Run →]({run_url}) |"
+                f"| **[{e['title_en']}](prompts/{e['id']}.md)**{thumb}<br><sub>{snippet}</sub> | {specs} | {badge} | [Prompt](prompts/{e['id']}.md) · [{run_label}]({run_url}) |"
             )
         parts.append("")
 
@@ -288,19 +300,19 @@ def render_readme_zh(data: dict) -> str:
         f"- **共收录 {total} 条完整可复用提示词**（存放于 [`prompts/`](prompts/) 与机器可读 [`data/prompts.json`](data/prompts.json)）：包含 **{lab_count} 套 Plykit Lab 原创实测商用配方** + **{comm_count} 条独立核验的社区创作者原帖提示词**。",
         "- **100% 原作者署名 + 24 小时下架保障**：所有社区案例均直链原帖并标明 `@作者`，严禁盗链竞品资源。",
         "- **参数与积分真相源同步**：全量 5 端点限制、70 路参考上限、口播语速死线与 Standard / Prime 明码积分全部对齐官方 OpenAPI。",
-        f"- **最近更新（{updated}）：** 首发上线 {lab_count} 套 Plykit Lab 实拍验证配方、{comm_count} 条社区高赞提示词、4 篇硬核攻略与 `skill/SKILL.md`。",
+        f"- **最近更新（{updated}）：** 补齐 `assets/posters/` 轻量关键帧海报、为 24 条已上架配方统一 `?prompt=<id>` 精准深链（彻底消除 26 条社区文本配方的悬空 `#id` 锚点），并新增标准路径 `skills/happywan-prompts/SKILL.md`。",
         "",
         "---",
         "",
         "## Plykit Lab 实拍验证展示（100% 自有产权）",
         "",
-        f"### 1. 顶奢香水瓶身锁字微距 — `I2V` · `5s` · `480p` · `180 积分`（[查看提示词](prompts/plykit-solstice-perfume-i2v.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?{UTM_README}#plykit-solstice-perfume-i2v)）",
+        f"### 1. 顶奢香水瓶身锁字微距 — `I2V` · `5s` · `480p` · `180 积分`（[查看提示词](prompts/plykit-solstice-perfume-i2v.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?prompt=plykit-solstice-perfume-i2v&{UTM_README})）",
         "![Plykit Lab HappyWan I2V 锁字实拍](assets/plykit-lab-perfume-i2v.webp)",
         "",
-        f"### 2. 三镜顶奢商业变速蒙太奇 — `R2V` · `10s` · `480p` · `360 积分`（[查看提示词](prompts/plykit-solstice-perfume-r2v-montage.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?{UTM_README}#plykit-solstice-perfume-r2v-montage)）",
+        f"### 2. 三镜顶奢商业变速蒙太奇 — `R2V` · `10s` · `480p` · `360 积分`（[查看提示词](prompts/plykit-solstice-perfume-r2v-montage.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?prompt=plykit-solstice-perfume-r2v-montage&{UTM_README})）",
         "![Plykit Lab HappyWan R2V 三镜蒙太奇](assets/plykit-lab-t2.webp)",
         "",
-        f"### 3. 盐湖三图多参考喷气车大片 — `R2V` · `10s` · `480p` · `360 积分`（[查看提示词](prompts/plykit-saltflats-3ref-streamliner.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?{UTM_README}#plykit-saltflats-3ref-streamliner)）",
+        f"### 3. 盐湖三图多参考喷气车大片 — `R2V` · `10s` · `480p` · `360 积分`（[查看提示词](prompts/plykit-saltflats-3ref-streamliner.md) · [在 Plykit 运行](https://plykit.ai/zh/happy-wan/prompts?prompt=plykit-saltflats-3ref-streamliner&{UTM_README})）",
         "![Plykit Lab HappyWan 三参考多模态实拍](assets/plykit-lab-t3.webp)",
         "",
         "---",
@@ -338,7 +350,7 @@ def render_readme_zh(data: dict) -> str:
         "npx skills add plykitai/awesome-happywan-prompts",
         "```",
         "",
-        "也可直接复制 [`skill/SKILL.md`](skill/SKILL.md) 或接入结构化数据 [`data/prompts.json`](data/prompts.json)。",
+        "也可直接复制 [`skills/happywan-prompts/SKILL.md`](skills/happywan-prompts/SKILL.md)（兼容路径 [`skill/SKILL.md`](skill/SKILL.md)）或接入结构化数据 [`data/prompts.json`](data/prompts.json)。",
         "",
         "---",
         "",
@@ -360,9 +372,11 @@ def render_readme_zh(data: dict) -> str:
             badge = "🧪 **Plykit Lab**" if e["origin"] == "plykit-lab" else f"[{e['author']}]({e['source_url']})"
             snippet = truncate_oneline(e["prompt"], 88)
             specs = f"`{e['mode']}` · `{e['duration_sec']}s` · `{e.get('aspect', '16:9')}`"
-            run_url = f"https://plykit.ai/zh/happy-wan/prompts?{UTM_README}#{e['id']}"
+            run_url = build_plykit_url(e, zh=True, utm=UTM_README)
+            run_label = "▶ 看样片并运行" if e.get("site_ready") else "去工作台试跑 →"
+            thumb = f"<br><a href=\"{run_url}\"><img src=\"{e['preview_asset']}\" width=\"160\" alt=\"{e['title_zh']}\" /></a>" if e.get("preview_asset") else ""
             parts.append(
-                f"| **[{e['title_zh']}](prompts/{e['id']}.md)**<br><sub>{snippet}</sub> | {specs} | {badge} | [完整提示词](prompts/{e['id']}.md) · [去运行 →]({run_url}) |"
+                f"| **[{e['title_zh']}](prompts/{e['id']}.md)**{thumb}<br><sub>{snippet}</sub> | {specs} | {badge} | [完整提示词](prompts/{e['id']}.md) · [{run_label}]({run_url}) |"
             )
         parts.append("")
 

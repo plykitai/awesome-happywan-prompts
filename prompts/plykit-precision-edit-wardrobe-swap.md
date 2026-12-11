@@ -1,12 +1,13 @@
 # Timestamped Precision Video Edit: Jacket & Lighting Swap (Edit)
 > **精准时序视频编辑：指定秒段换装与光影重塑（视频编辑）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-precision-edit-wardrobe-swap&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-precision-edit-wardrobe-swap` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap) |
 | **Mode** | `edit-video` |
 | **Category** | `precision-edit` |
@@ -30,6 +31,6 @@ Precision edit on @Video1 using @Image1 (matte terracotta waxed-canvas utility j
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (edit-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap)
+- **Try interactively on Plykit:** [Run HappyWan (edit-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-precision-edit-wardrobe-swap&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-precision-edit-wardrobe-swap)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -1,12 +1,13 @@
 # Seamless Video Extend: Continuing from Final Frame Action (Extend)
 > **无缝视频续写：承接尾帧状态平滑延续 10 秒剧情（视频续写）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-video-extend-seamless-twist&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-video-extend-seamless-twist` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist) |
 | **Mode** | `extend-video` |
 | **Category** | `precision-edit` |
@@ -30,6 +31,6 @@ Continuing seamlessly with zero cut or lighting jump from the exact final frame 
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (extend-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist)
+- **Try interactively on Plykit:** [Run HappyWan (extend-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-video-extend-seamless-twist&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-video-extend-seamless-twist)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

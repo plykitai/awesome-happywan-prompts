@@ -1,12 +1,13 @@
 # 10s Vertical 9:16 Gym Mirror Fitness Reference Video
 > **10 秒 9:16 竖屏健身房镜面跟练参考生视频**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `gym-mirror-side-bends` |
 | **Origin** | Community Creator (@simonecanciello) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@simonecanciello](https://x.com/simonecanciello/status/2129991220868813283) |
 | **Mode** | `reference-to-video` |
 | **Category** | `ecommerce` |
@@ -42,6 +43,6 @@ The result must look like genuine smartphone footage of a real fitness influence
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#gym-mirror-side-bends)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@simonecanciello](https://x.com/simonecanciello/status/2129991220868813283)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

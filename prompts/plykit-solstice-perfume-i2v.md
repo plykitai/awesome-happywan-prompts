@@ -1,12 +1,13 @@
 # Luxury Perfume Typography Lock (5s I2V · Verified 180 cr)
 > **顶奢香水瓶身锁字微距（5 秒图生视频 · 实测 180 积分）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-solstice-perfume-i2v)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-solstice-perfume-i2v&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-solstice-perfume-i2v` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-solstice-perfume-i2v) |
 | **Mode** | `image-to-video` |
 | **Category** | `ecommerce` |
@@ -19,7 +20,7 @@
 
 ## Plykit Lab Verified Frame Strip
 
-![Luxury Perfume Typography Lock (5s I2V · Verified 180 cr)](../assets/plykit-lab-perfume-i2v.webp)
+[![Luxury Perfume Typography Lock (5s I2V · Verified 180 cr)](../assets/plykit-lab-perfume-i2v.webp)](https://plykit.ai/happy-wan/prompts?prompt=plykit-solstice-perfume-i2v&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Production Notes / 实战要点
 
@@ -34,6 +35,6 @@ High-budget tabletop luxury perfume commercial starting from the input frame: go
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (image-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-solstice-perfume-i2v)
+- **Try interactively on Plykit:** [Run HappyWan (image-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-solstice-perfume-i2v&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-solstice-perfume-i2v)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

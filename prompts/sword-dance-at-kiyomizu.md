@@ -1,12 +1,13 @@
 # 45s Edo-Period Kyoto Kiyomizu-dera Stage Sword Dance (Japanese)
 > **45 秒江户初期京都清水寺悬空木舞台剑舞（日语）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `sword-dance-at-kiyomizu` |
 | **Origin** | Community Creator (@mi7_crypto) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@mi7_crypto](https://x.com/mi7_crypto/status/2130121079175934252) |
 | **Mode** | `text-to-video` |
 | **Category** | `vfx-action` |
@@ -41,6 +42,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#sword-dance-at-kiyomizu)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@mi7_crypto](https://x.com/mi7_crypto/status/2130121079175934252)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

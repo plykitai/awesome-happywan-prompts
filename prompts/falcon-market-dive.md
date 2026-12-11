@@ -1,12 +1,13 @@
 # 45s Nature-Doc Continuous Take: Peregrine Falcon Market Dive
 > **45 秒自然纪录片风格游隼俯冲集市一镜到底**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#falcon-market-dive)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `falcon-market-dive` |
 | **Origin** | Community Creator (@AITutorZone) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -41,6 +42,6 @@ AVOID: cuts, changing bird species or color, extra wings, morphing feathers, a c
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#falcon-market-dive)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

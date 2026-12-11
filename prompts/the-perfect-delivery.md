@@ -1,12 +1,13 @@
 # 45s ARRI Alexa 35 European Luxury Fashion Commercial
 > **45 秒 ARRI Alexa 35 欧洲顶奢时尚商业广告**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-perfect-delivery)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=the-perfect-delivery&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `the-perfect-delivery` |
 | **Origin** | Community Creator (@bmx_ai13) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@bmx_ai13](https://x.com/bmx_ai13/status/2130108955171172435) |
 | **Mode** | `text-to-video` |
 | **Category** | `ecommerce` |
@@ -463,6 +464,6 @@ Exactly 45 seconds of polished, photorealistic luxury fashion advertising with s
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#the-perfect-delivery)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=the-perfect-delivery&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@bmx_ai13](https://x.com/bmx_ai13/status/2130108955171172435)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

@@ -1,12 +1,13 @@
 # 3-Reference Salt Flats Jet Streamliner (10s R2V · Verified 360 cr)
 > **盐湖三图多参考喷气车大片（10 秒多参考生视频 · 实测 360 积分）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-saltflats-3ref-streamliner)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-saltflats-3ref-streamliner&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `plykit-saltflats-3ref-streamliner` |
 | **Origin** | Plykit Lab Verified Recipe |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-saltflats-3ref-streamliner) |
 | **Mode** | `reference-to-video` |
 | **Category** | `vfx-action` |
@@ -19,7 +20,7 @@
 
 ## Plykit Lab Verified Frame Strip
 
-![3-Reference Salt Flats Jet Streamliner (10s R2V · Verified 360 cr)](../assets/plykit-lab-t3.webp)
+[![3-Reference Salt Flats Jet Streamliner (10s R2V · Verified 360 cr)](../assets/plykit-lab-t3.webp)](https://plykit.ai/happy-wan/prompts?prompt=plykit-saltflats-3ref-streamliner&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Production Notes / 实战要点
 
@@ -34,6 +35,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#plykit-saltflats-3ref-streamliner)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-saltflats-3ref-streamliner&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts#plykit-saltflats-3ref-streamliner)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

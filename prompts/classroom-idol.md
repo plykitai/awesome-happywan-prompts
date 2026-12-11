@@ -1,12 +1,13 @@
 # 30s Japanese Classroom Solo Dance MV with Mixed-Media Crayon FX
 > **30 秒日式教室偶像独舞 MV（实拍+蜡笔涂鸦特效）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#classroom-idol)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `classroom-idol` |
 | **Origin** | Community Creator (@Naonekozamurai) |
+| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
 | **Author / Credit** | [@Naonekozamurai](https://x.com/Naonekozamurai/status/2129529184385126715) |
 | **Mode** | `reference-to-video` |
 | **Category** | `animation` |
@@ -67,6 +68,6 @@ idol4K.jpgは全15カットを通じた主人公の外見の基準とする。�
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#classroom-idol)
+- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@Naonekozamurai](https://x.com/Naonekozamurai/status/2129529184385126715)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.

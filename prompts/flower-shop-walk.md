@@ -1,12 +1,13 @@
 # 45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)
 > **45 秒斯坦尼康一镜到底穿花店（严守玻璃门物理边界）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#flower-shop-walk)
+[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 | Field | Value |
 |---|---|
 | **ID** | `flower-shop-walk` |
 | **Origin** | Community Creator (@niki2ai) |
+| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
 | **Author / Credit** | [@niki2ai](https://x.com/niki2ai/status/2129425663941922951) |
 | **Mode** | `text-to-video` |
 | **Category** | `cinematic` |
@@ -15,6 +16,10 @@
 | **Language** | `zh` |
 | **Published** | `2026-12-06` |
 | **Tags** | `one-take`, `steadicam`, `physics-lock`, `zh` |
+
+## Visual Keyframe Poster
+
+[![45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)](../assets/posters/flower-shop-walk.webp)](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 
 ## Full Verbatim Prompt
 
@@ -43,6 +48,6 @@
 
 ---
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts#flower-shop-walk)
+- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
 - **Original Post / Credit:** [@niki2ai](https://x.com/niki2ai/status/2129425663941922951)
 - **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
