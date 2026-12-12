@@ -51,3 +51,7 @@ HappyWan's `reference-to-video` accepts images up to **`8,000 px`** on the long 
 - **锁字与材质双稳诀窍（实测 180 积分过关）**：让商品主体在特写段保持静止，靠**移动的硬光斑、折射焦散与逆光微雾**制造高级动态感；严禁在提示词里堆砌「8K/超写实/照片级」等塑料感触发词。
 - **8:1 电商详情长图直出广告**：`reference-to-video` 支持最长 `8000px`、长宽比 `<= 8:1` 的商品详情长图，直接挂载 `@图1` 并声明「仅提取商品外观与卖点结构，严禁保留图文排版、文字贴纸与分割线」。
 - **精准编辑（Edit）**：按时间戳（`03–06s`）、镜头号或触发动作下指令；上传前先裁掉无用原片片段，能直接省下输入视频秒数积分。
+
+## Current integration boundary / 当前集成边界
+
+Edit and Extend source videos have a 30s server probe cap (Edit 30s); Edit inherits source duration/aspect. Extend accepts no image/audio references or aspect_ratio override. Historical credit examples are not a current quote: confirm the live quote before submission. See the installed SKILL.md for async_sla and audio_contract.

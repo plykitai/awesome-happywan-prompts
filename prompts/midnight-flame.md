@@ -1,23 +1,17 @@
 # 10s Crimson-Haired Anime Character Action Scene
-> **10 秒红发二次元角色「午夜烈焰」动画打戏**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+10 秒红发二次元角色「午夜烈焰」动画打戏
 
-| Field | Value |
-|---|---|
-| **ID** | `midnight-flame` |
-| **Origin** | Community Creator (@maell55) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@maell55](https://x.com/maell55/status/2130120520104284583) |
-| **Mode** | `text-to-video` |
-| **Category** | `animation` |
-| **Duration / Aspect** | `10s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-08` |
-| **Tags** | `anime`, `10s`, `character-action` |
+ID: `midnight-flame` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: animation, anime, 10s, character-action
+
+Creator: @maell55 · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 Kaen Ignis — 10-Second Anime Scene: “Midnight Flame”**
@@ -35,8 +29,4 @@ Kaen Ignis — 10-Second Anime Scene: “Midnight Flame”**
 **Visual style:** Premium cinematic 2D anime, expressive facial animation, natural lip-sync, detailed flowing hair, neon city skyline, warm golden firelight against cool violet shadows, atmospheric wind, continuous single-shot camera movement, smooth animation, no text or subtitles.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@maell55](https://x.com/maell55/status/2130120520104284583)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

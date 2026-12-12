@@ -1,23 +1,17 @@
 # 45s Intercut Comedy: 1970s TV Weather Studio vs. Woollen World
-> **45 秒双世界交叉剪辑：70 年代复古天气预报与羊毛定格世界**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒双世界交叉剪辑：70 年代复古天气预报与羊毛定格世界
 
-| Field | Value |
-|---|---|
-| **ID** | `the-woollen-forecast` |
-| **Origin** | Community Creator (@ailker) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@ailker](https://x.com/ailker/status/2129702325921173649) |
-| **Mode** | `text-to-video` |
-| **Category** | `animation` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-06` |
-| **Tags** | `intercut`, `stop-motion-vibe`, `comedy`, `45s` |
+ID: `the-woollen-forecast` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: animation, intercut, stop-motion-vibe, comedy, 45s
+
+Creator: @ailker · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 A 45-second comedy short film, "Forecast". Two worlds are intercut: a 1970s regional TV weather studio, photorealistic, warm vintage colour and film grain; and the tiny handmade stop-motion town that lives inside the studio's relief map, where the weather presenter's hand is a force of nature.
@@ -34,8 +28,4 @@ Shot 9 (town, final): A tiny puppet mayor on a ladder on the church roof holds u
 Sound: no background score. Studio room tone and the Presenter's cheerful English broadcast voice in the studio shots; in the town shots, tiny muffled versions of his voice from far above like distant thunder, felt slapping onto board, little umbrella pops, a cow moo, wind.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@ailker](https://x.com/ailker/status/2129702325921173649)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

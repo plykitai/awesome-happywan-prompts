@@ -1,29 +1,17 @@
 # 45s Chinese Period Drama OTS Reverse-Shot & 180° Axis Lock (T2V)
-> **45 秒古装权谋过肩正反打与 180° 轴线锁定（文生视频）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=plykit-zh-court-drama-45s-ots&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒古装权谋过肩正反打与 180° 轴线锁定（文生视频）
 
-| Field | Value |
-|---|---|
-| **ID** | `plykit-zh-court-drama-45s-ots` |
-| **Origin** | Plykit Lab Verified Recipe |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-zh-court-drama-45s-ots&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts) |
-| **Mode** | `text-to-video` |
-| **Category** | `talking-head` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `zh` |
-| **Published** | `2026-12-09` |
-| **Tags** | `chinese-drama`, `180-axis-lock`, `ots`, `45s` |
-| **Plykit Credit Quote** | 3,240 credits (Standard 45s 720p) · 1,620 credits at 480p |
+ID: `plykit-zh-court-drama-45s-ots` · Mode: `text-to-video`
 
-## Production Notes / 实战要点
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: talking-head, chinese-drama, 180-axis-lock, ots, 45s
 
-- **EN:** Demonstrates landmark-based spatial anchoring (carved window east, tea table center, brazier south-west) + Chinese dialogue strictly paced at 4–6 chars/s + inner monologue without lip movement.
-- **ZH:** 示范固定物理参照系（东窗/中案/南炭盆）守死 180° 轴线、4–6 字/秒克制中文台词密度，以及「闭口不对口型」内心独白语法。
+Creator: @plykitai · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+## Prompt / 提示词
 
 ```text
 【概要】45秒古装权谋对峙戏，24fps电影实拍质感，全程严守180度轴线，自然哑光肤感与真实烛火明暗对比，无字幕无水印。
@@ -36,8 +24,10 @@
 [00:31.0-00:45.0] 缓慢拉至中全景：老臣抬眸凝视她两秒，伸手缓缓推回密函，{炭盆木炭爆裂一声轻响}，室内陷入两秒压迫静默，烛火轻轻摇曳。纯现场同期拟音，严禁背景配乐。
 ```
 
----
+## Notes / 说明
 
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=plykit-zh-court-drama-45s-ots&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@plykitai](https://plykit.ai/happy-wan/prompts?prompt=plykit-zh-court-drama-45s-ots&utm_source=github&utm_medium=prompt_source&utm_campaign=awesome-happywan-prompts)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+Demonstrates landmark-based spatial anchoring (carved window east, tea table center, brazier south-west) + Chinese dialogue strictly paced at 4–6 chars/s + inner monologue without lip movement.
+
+示范固定物理参照系（东窗/中案/南炭盆）守死 180° 轴线、4–6 字/秒克制中文台词密度，以及「闭口不对口型」内心独白语法。
+
+Historical sample quote (not a current execution quote): 3,240 credits (Standard 45s 720p) · 1,620 credits at 480p

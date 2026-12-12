@@ -1,23 +1,17 @@
 # 10s Vertical 9:16 Gym Mirror Fitness Reference Video
-> **10 秒 9:16 竖屏健身房镜面跟练参考生视频**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+10 秒 9:16 竖屏健身房镜面跟练参考生视频
 
-| Field | Value |
-|---|---|
-| **ID** | `gym-mirror-side-bends` |
-| **Origin** | Community Creator (@simonecanciello) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@simonecanciello](https://x.com/simonecanciello/status/2129991220868813283) |
-| **Mode** | `reference-to-video` |
-| **Category** | `ecommerce` |
-| **Duration / Aspect** | `10s` · `9:16` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-07` |
-| **Tags** | `fitness`, `vertical-9-16`, `r2v`, `10s` |
+ID: `gym-mirror-side-bends` · Mode: `reference-to-video`
 
-## Full Verbatim Prompt
+Role: ecommerce_brand, marketers_growth · Task: product_food_commercial
+Output: `video_clip_storyboard` · Tags: ecommerce, fitness, vertical-9-16, r2v, 10s
+
+Creator: @simonecanciello · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 Create a hyper-realistic 10-second vertical 9:16 fitness video featuring the woman from {image1}.
@@ -41,8 +35,4 @@ No dialogue, music, captions, beauty filters, cinematic effects or artificial sk
 The result must look like genuine smartphone footage of a real fitness influencer.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@simonecanciello](https://x.com/simonecanciello/status/2129991220868813283)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

@@ -1,23 +1,17 @@
 # 14s 4-Shot Garden Wedding Night Scene (Script-Format Prompt)
-> **14 秒 4 镜花园夜宴舞池（好莱坞剧本格式提示词）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+14 秒 4 镜花园夜宴舞池（好莱坞剧本格式提示词）
 
-| Field | Value |
-|---|---|
-| **ID** | `death-on-the-dance-floor` |
-| **Origin** | Community Creator (@PJaccetturo) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@PJaccetturo](https://x.com/PJaccetturo/status/2129977597060960366) |
-| **Mode** | `text-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `14s` · `21:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-07` |
-| **Tags** | `screenplay-format`, `4-shots`, `night-lighting` |
+ID: `death-on-the-dance-floor` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, screenplay-format, 4-shots, night-lighting
+
+Creator: @PJaccetturo · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 [DEATH - SHOW ME - P2 SC4-C - EXT. GARDEN WEDDING DANCE FLOOR, NIGHT, STRING LIGHTS - LATE 20s WEDDING - 10s - 4 SHOTS, HANDHELD, ANAMORPHIC, 180 RULE, NEW ANGLE EVERY SHOT - v2]
@@ -46,8 +40,4 @@ SOUND: <the murmur of a party>, <glasses clinking somewhere>, <shoes shuffling o
 STRICTLY EXCLUDE: no guest looking at Death or at camera; no sharp background faces; no words; no kiss; no scythe or staff; no readable signs; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@PJaccetturo](https://x.com/PJaccetturo/status/2129977597060960366)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

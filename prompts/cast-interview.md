@@ -1,23 +1,17 @@
 # 45s Japanese TV Broadcast Two-Shot Cast Interview VTR
-> **45 秒日综电视录播双人访谈多机位切镜 VTR**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=cast-interview&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒日综电视录播双人访谈多机位切镜 VTR
 
-| Field | Value |
-|---|---|
-| **ID** | `cast-interview` |
-| **Origin** | Community Creator (@pan_dot_hironi3) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@pan_dot_hironi3](https://x.com/pan_dot_hironi3/status/2129489337427567012) |
-| **Mode** | `text-to-video` |
-| **Category** | `talking-head` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `ja` |
-| **Published** | `2026-12-06` |
-| **Tags** | `interview`, `broadcast`, `ja`, `dialogue` |
+ID: `cast-interview` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: talking-head, interview, broadcast, ja, dialogue
+
+Creator: @pan_dot_hironi3 · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · runnable catalog record
+
+## Prompt / 提示词
 
 ```text
 【スタイル】
@@ -40,8 +34,4 @@
 顔が映るのは2人だけ。インタビュアーは画面外で、姿も手も映さない。座る位置は全編で固定：魔女役の女優は画面左、アイドルは画面右。入れ替わらない、立ち上がらない。2人の顔・髪色・衣装を混ぜない（アイドルは帽子をかぶらない、魔女役の女優にヘアピンを付けない）。台詞は指定した人物だけが口を動かし、もう1人は口を閉じて聞く。2人が同時に話さない。杖は魔女役の女優が全編で右手に持ったまま、アイドルには持たせない。マイクは画面に映さない。光の演出は26〜36秒の間だけ。画面内に文字・ロゴ・字幕・テロップを出さない。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=cast-interview&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@pan_dot_hironi3](https://x.com/pan_dot_hironi3/status/2129489337427567012)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

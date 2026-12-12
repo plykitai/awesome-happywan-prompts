@@ -57,3 +57,7 @@ In `reference-to-video` and `edit-video`, you can attach up to **10 reference au
 - **三轨防串味**：台词写清说话人+情绪+语气词并用 `「 」` 包裹；音效用 `{ }`；非语言气息用 `<轻笑>` / `<吸气>`；内心独白必须注明**「嘴唇紧闭不对口型」**。
 - **反音乐污染**：写实片、广告微距或审讯文戏务必明写**「纯现场同期拟音，严禁配乐/背景音乐，无字幕」**。
 - **复刻参考 BGM**：挂载 `@Audio1` 复刻节奏或配乐时，视频输出时长必须与该参考音频时长保持一致。
+
+## Current integration boundary / 当前集成边界
+
+Edit and Extend source videos have a 30s server probe cap (Edit 30s); Edit inherits source duration/aspect. Extend accepts no image/audio references or aspect_ratio override. Historical credit examples are not a current quote: confirm the live quote before submission. See the installed SKILL.md for async_sla and audio_contract.

@@ -1,23 +1,17 @@
 # 45s Character-Sheet Locked Fantasy Sequence (NEFRA)
-> **45 秒设定集三视图锁定角色奇幻动画短片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒设定集三视图锁定角色奇幻动画短片
 
-| Field | Value |
-|---|---|
-| **ID** | `golden-dragon-sheet` |
-| **Origin** | Community Creator (@Mayz1169) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@Mayz1169](https://x.com/Mayz1169/status/2129514196308246939) |
-| **Mode** | `reference-to-video` |
-| **Category** | `animation` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-06` |
-| **Tags** | `character-sheet`, `fantasy`, `r2v`, `45s` |
+ID: `golden-dragon-sheet` · Mode: `reference-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: animation, character-sheet, fantasy, r2v, 45s
+
+Creator: @Mayz1169 · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 Character reference "NEFRA" — appearance strictly per the character sheet: dark skin, white bobbed hair with straight bangs and a plume of white feather-like strands tied atop her head, golden eyes, black-and-gold headband with tasseled gold earrings, white bandeau top with a translucent white shawl, black-and-white layered slit skirt hung with gold plates and tassels, gold armlets, collar, and anklets, barefoot, carrying ONE golden staff crowned by a crescent cradling a glowing orb. Exactly one NEFRA, same outfit and same single staff in every shot; the staff never leaves her hand.
@@ -45,8 +39,4 @@ Story: "The Buried City" — a desert oracle falls into a thousand-year-old city
 Style: epic fantasy RPG × desert mythology × AAA game-CG, the desolate grandeur of Dune with Final Fantasy / Genshin staging. Signature VFX: flowing-sand physics (sinkhole, the dragon's cascading sand body, sand torrent, crumbling stone) interwoven with golden rune magic (barrier, sand blades, rune network, light chains). Extreme scale contrast between the tiny oracle and the colossal guardian. Palette: golden sand, warm gold runes, ochre dust, deep shadowed stone underground, white-gold character, sunset orange. Lighting: dusk light shafts from above, self-illuminated staff and runes, volumetric haze. Camera: slow push, over-the-shoulder reveal, high-speed tracking chase, spiral crane over the city, final wide hold. Continuous flow, no hard resets of location. No dialogue, no text on screen. Sound: wind, pouring sand, grinding stone, dragon roars, rune hums, a deep choir swell at the gate opening. 4K, cinematic lighting, HDR, rich sand-particle detail.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@Mayz1169](https://x.com/Mayz1169/status/2129514196308246939)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

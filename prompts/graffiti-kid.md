@@ -1,27 +1,19 @@
 # Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City
-> **黑白城市中的涂鸦潮玩少年 3D 动画短片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+黑白城市中的涂鸦潮玩少年 3D 动画短片
 
-| Field | Value |
-|---|---|
-| **ID** | `graffiti-kid` |
-| **Origin** | Community Creator (@hellorob) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@hellorob](https://x.com/hellorob/status/2129413632870216115) |
-| **Mode** | `reference-to-video` |
-| **Category** | `animation` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-06` |
-| **Tags** | `3d-animation`, `stylized`, `color-pop`, `45s` |
+ID: `graffiti-kid` · Mode: `reference-to-video`
 
-## Visual Keyframe Poster
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: animation, 3d-animation, stylized, color-pop, 45s
 
-[![Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City](../assets/posters/graffiti-kid.webp)](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+Creator: @hellorob · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+![Preview: Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City](../assets/posters/graffiti-kid.webp)
+
+## Prompt / 提示词
 
 ```text
 A stylised 3D animated short. The boy from Image 1, a vinyl-toy cartoon kid covered in graffiti, is the only colour in an unfinished blockout city: untextured matte grey clay buildings, sidewalks, lamp posts, hydrants, bollards and mailboxes under a flat pale grey sky.
@@ -69,8 +61,4 @@ AUDIO: The fullest groove so far, with a rubbery pop and a brass stab on the mai
 [0:41.25–0:45] His free hand slaps the ground. A shockwave of paint bursts outward, hits the lens and wipes the frame. It clears on the same HIGH WIDE view as the first shot, the camera still rising. The wave of graffiti floods up the tower. The tower swells and pops into colour the way the hydrant did, and the wave ripples out across the skyline, each building swelling, popping and wobbling one after another. Far below he flops onto his back, arms wide, laughing. The camera slows to a stop and holds.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=graffiti-kid&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@hellorob](https://x.com/hellorob/status/2129413632870216115)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

@@ -1,0 +1,237 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "RecipeSpec v2 distribution projection (not execution schema)",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "total_count",
+    "shelf_counts",
+    "entries"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "2.0.0-distribution"
+    },
+    "total_count": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "shelf_counts": {
+      "type": "object"
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "origin",
+          "prompt",
+          "title_en",
+          "title_zh",
+          "author",
+          "source_url",
+          "mode",
+          "roles",
+          "tasks",
+          "output_type",
+          "tags_l3",
+          "visual_ready",
+          "runnable",
+          "visual_evidence",
+          "cta_mode",
+          "shelf_status",
+          "attribution",
+          "duration_sec"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          },
+          "origin": {
+            "type": "string",
+            "enum": [
+              "plykit-lab",
+              "community"
+            ]
+          },
+          "prompt": {
+            "type": "string",
+            "minLength": 50
+          },
+          "title_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "title_zh": {
+            "type": "string",
+            "minLength": 1
+          },
+          "author": {
+            "type": "string",
+            "pattern": "^@"
+          },
+          "source_url": {
+            "type": "string",
+            "pattern": "^https://"
+          },
+          "mode": {
+            "type": "string",
+            "enum": [
+              "text-to-video",
+              "image-to-video",
+              "first-last-frame",
+              "reference-to-video",
+              "edit-video",
+              "extend-video"
+            ]
+          },
+          "roles": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "ecommerce_brand",
+                "content_social_creators",
+                "designers_product_teams",
+                "marketers_growth",
+                "everyday_personal"
+              ]
+            }
+          },
+          "tasks": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "enum": [
+                "product_food_commercial",
+                "ads_posters_thumbnails",
+                "image_editing_restoration_localization",
+                "brand_ui_game_interactive_assets",
+                "infographics_explainers",
+                "portrait_fashion_try_on",
+                "creative_art_comics_3d",
+                "video_multi_step_flows"
+              ]
+            }
+          },
+          "output_type": {
+            "type": "string",
+            "enum": [
+              "single_image",
+              "transparent_layered_svg_perception",
+              "before_after_edit_tool",
+              "video_clip_storyboard",
+              "multi_step_recipe_agent_skill"
+            ]
+          },
+          "tags_l3": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "visual_ready": {
+            "type": "boolean"
+          },
+          "runnable": {
+            "type": "boolean"
+          },
+          "visual_evidence": {
+            "type": "string",
+            "minLength": 1
+          },
+          "cta_mode": {
+            "type": "string",
+            "enum": [
+              "run_on_plykit",
+              "blueprint_only"
+            ]
+          },
+          "shelf_status": {
+            "type": "object",
+            "required": [
+              "visual_ready",
+              "runnable",
+              "index_eligible",
+              "public_visible"
+            ],
+            "properties": {
+              "visual_ready": {
+                "type": "boolean"
+              },
+              "runnable": {
+                "type": "boolean"
+              },
+              "index_eligible": {
+                "type": "boolean"
+              },
+              "public_visible": {
+                "type": "boolean"
+              }
+            },
+            "additionalProperties": false
+          },
+          "attribution": {
+            "type": "object",
+            "required": [
+              "source_type",
+              "creator_handle",
+              "source_url",
+              "via_collection",
+              "license_spdx",
+              "sample_origin",
+              "takedown_contact"
+            ],
+            "properties": {
+              "source_type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "creator_handle": {
+                "type": "string",
+                "minLength": 1
+              },
+              "source_url": {
+                "type": "string",
+                "minLength": 1
+              },
+              "via_collection": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "license_spdx": {
+                "type": "string",
+                "minLength": 1
+              },
+              "sample_origin": {
+                "type": "string",
+                "minLength": 1
+              },
+              "takedown_contact": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "additionalProperties": false
+          },
+          "duration_sec": {
+            "type": "integer",
+            "minimum": 2,
+            "maximum": 45
+          }
+        }
+      }
+    }
+  }
+}

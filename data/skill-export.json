@@ -1,0 +1,15 @@
+{
+  "files": {
+    "scripts/build_readme.py": "69d62069362a7404bdae6ffe4ce3330ee1bd78e39207e2bd6c5067152bc077c8",
+    "scripts/repository_checks.py": "0e5ea5bc43a9a739685b1be2ba0950032db61ce6a74b4f3bb12dcadc91cc25a4",
+    "skills/happywan-prompts/SKILL.md": "34f59f2eb7d164b659d39d400ad43fdfa9b250aab90f372bf2eeda1dbe45216e",
+    "skills/happywan-prompts/references/01-five-modes-and-specs.md": "4e6500fe8262211eb0e1776e0d4a38e4bee17640ec2e579964ad126c72a1392c",
+    "skills/happywan-prompts/references/02-45s-three-beat-pacing.md": "ea444fcbad2b9f164951752163fbb1f6b1a7ef28f41651a5031f1d1d57ff27e3",
+    "skills/happywan-prompts/references/03-audio-lipsync-and-bgm.md": "21c68397ea015d6f6545b2a437a62b4c5614a4c7632628eef58f6c71a49bbb03",
+    "skills/happywan-prompts/references/04-ecommerce-and-precision-edit.md": "21974c9e31496468cff667f7785ab73f48032e7b108e598abc5120390fe89b23",
+    "skills/happywan-prompts/references/5beat-and-3track-audio.md": "9d3f0e61936842035e7b4932421efb693e337dbcd307938a8878d11059764caa",
+    "skills/happywan-prompts/references/endpoints-and-pricing.md": "e79f6a17fbcd273ace199a1cd56332ef62cb6c0f247fd0a787cc1a2787ab68a0",
+    "skills/happywan-prompts/references/pitfalls-and-routing.md": "0ea8de1f7aaf1f60472fe1e4aeaea6211f0226d8d752c0a0d9fc469763ddaeb0"
+  },
+  "source_repository": "plykitai/plykit-skills"
+}

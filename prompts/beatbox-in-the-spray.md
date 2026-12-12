@@ -1,27 +1,19 @@
 # 31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)
-> **31 秒严格卡点 @Audio1 节拍的超现实口技 MV**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+31 秒严格卡点 @Audio1 节拍的超现实口技 MV
 
-| Field | Value |
-|---|---|
-| **ID** | `beatbox-in-the-spray` |
-| **Origin** | Community Creator (@minmin_4410) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@minmin_4410](https://x.com/minmin_4410/status/2130105660063060086) |
-| **Mode** | `reference-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `31s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `ja` |
-| **Published** | `2026-12-08` |
-| **Tags** | `bgm-sync`, `audio-ref`, `ja`, `music-video` |
+ID: `beatbox-in-the-spray` · Mode: `reference-to-video`
 
-## Visual Keyframe Poster
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, bgm-sync, audio-ref, ja, music-video
 
-[![31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)](../assets/posters/beatbox-in-the-spray.webp)](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+Creator: @minmin_4410 · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+![Preview: 31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)](../assets/posters/beatbox-in-the-spray.webp)
+
+## Prompt / 提示词
 
 ```text
 約31秒のミュージックビデオ。実写映画品質、24fps。コミカルでシュール、勢いと迫力に満ちたビートボックス・アンセム。高速カット割り、 @[Audio 1]に完全同期した映像編集、ダイナミックなカメラワーク、急激なズーム、ローアングル、極端な顔・口元・手足のクローズアップを多用する。
@@ -41,8 +33,4 @@
 @[Image 1](image_1)と@[Image 2](image_2)の顔、髪型、衣装、身体的特徴を厳密に維持する。二人の顔や衣装を混同しない。ボーカリストは歌唱に専念し、ダンサーはダンスに専念する。ダンサーの動きは激しく大胆に、しかし人体構造を破綻させない。全編を通して実写映画の質感を維持し、3Dアニメ調やイラスト調にしない。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=beatbox-in-the-spray&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@minmin_4410](https://x.com/minmin_4410/status/2130105660063060086)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

@@ -1,27 +1,19 @@
 # 45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)
-> **45 秒斯坦尼康一镜到底穿花店（严守玻璃门物理边界）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒斯坦尼康一镜到底穿花店（严守玻璃门物理边界）
 
-| Field | Value |
-|---|---|
-| **ID** | `flower-shop-walk` |
-| **Origin** | Community Creator (@niki2ai) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@niki2ai](https://x.com/niki2ai/status/2129425663941922951) |
-| **Mode** | `text-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `zh` |
-| **Published** | `2026-12-06` |
-| **Tags** | `one-take`, `steadicam`, `physics-lock`, `zh` |
+ID: `flower-shop-walk` · Mode: `text-to-video`
 
-## Visual Keyframe Poster
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, one-take, steadicam, physics-lock, zh
 
-[![45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)](../assets/posters/flower-shop-walk.webp)](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+Creator: @niki2ai · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+![Preview: 45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)](../assets/posters/flower-shop-walk.webp)
+
+## Prompt / 提示词
 
 ```text
 写实电影质感的 45 秒一镜到底长镜头，全程只有一个连续镜头，没有剪辑、跳切或空间跳跃。斯坦尼康手持跟拍，摄影机以正常步速移动。摄影机和人物都只能穿过敞开的门洞进出店铺，绝不能穿过玻璃、橱窗或墙；所有玻璃门和橱窗玻璃始终存在、清晰可见。ARRI Alexa 35，Cooke S4 镜头，柯达 Vision3 250D 胶片颗粒，初秋清晨低角度暖金色逆光，暖琥珀、橄榄绿、奶油白色调。 
@@ -46,8 +38,4 @@
 全程：人物长相、服装、包和道具与参考图严格一致；物品不会凭空出现、消失、变多或换位置；动作符合物理规律。声音：清晨街道环境声、脚步声、门铃声、咬酥皮声、翻书声、咖啡机蒸汽声，配温柔的钢琴配乐，无对白。画面中不出现字幕和水印。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=flower-shop-walk&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@niki2ai](https://x.com/niki2ai/status/2129425663941922951)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

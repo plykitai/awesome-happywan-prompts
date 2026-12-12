@@ -1,6 +1,6 @@
 MIT License
 
-Copyright (c) 2026 Plykit (https://plykit.ai)
+Copyright (c) 2026 Plykit
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,18 +19,3 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
-
----
-
-### Third-Party Content Notice
-
-The MIT License above applies to this repository's directory structure, build
-and validation scripts, original Plykit Lab recipes, technical guides, visual
-assets in `assets/`, and the `skill/SKILL.md` agent skill.
-
-Community-submitted and publicly shared third-party prompts indexed in
-`data/prompts.json` and `prompts/*.md` remain the intellectual property of
-their respective creators, credited by handle and linked directly to their
-original public posts. If you are a creator and would like an entry updated
-or removed within 24 hours, please open a Takedown Request issue or email
-support@plykit.ai.

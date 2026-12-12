@@ -1,27 +1,19 @@
 # 45s Vertical 9:16 High-Altitude Glacier Snowboard Action
-> **45 秒 9:16 竖屏高海拔冰川极限单板速降动作大片**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒 9:16 竖屏高海拔冰川极限单板速降动作大片
 
-| Field | Value |
-|---|---|
-| **ID** | `alpine-ski-run` |
-| **Origin** | Community Creator (@wquguru) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@wquguru](https://x.com/wquguru/status/2129784212362264751) |
-| **Mode** | `text-to-video` |
-| **Category** | `vfx-action` |
-| **Duration / Aspect** | `45s` · `9:16` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `zh` |
-| **Published** | `2026-12-07` |
-| **Tags** | `snowboard`, `vertical-9-16`, `zh`, `45s` |
+ID: `alpine-ski-run` · Mode: `text-to-video`
 
-## Visual Keyframe Poster
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: vfx-action, snowboard, vertical-9-16, zh, 45s
 
-[![45s Vertical 9:16 High-Altitude Glacier Snowboard Action](../assets/posters/alpine-ski-run.webp)](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+Creator: @wquguru · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+![Preview: 45s Vertical 9:16 High-Altitude Glacier Snowboard Action](../assets/posters/alpine-ski-run.webp)
+
+## Prompt / 提示词
 
 ```text
 生成一条完整的 45 秒竖屏 9:16 高海拔冰川奇观极限单板速降动作大片。
@@ -60,8 +52,4 @@
 全片保持同一位东亚女滑手、同一套亮面樱桃红紧身连体皮衣与黑色束腰皮带、同一块黑色红线单板、同一条冰川玻璃台至金色冰湖的下坡路线和同一方向（左上方）的午后暖金斜阳与电光蓝冰反光。速度感来自悬空深渊俯冲机位、蓝冰隧道与碎冰近景视差、金色逆光雪浪以及末段越来越短的硬切。声音只用高空呼啸风声、单板金属刃切冰面与压雪声、冰洞空旷回声、冰柱炸裂脆响、冰晶轻碰护目镜的清脆叮响、落地砸雪声、急刹刮雪声与人物轻喘呼吸；子弹时间瞬间将风声与环境声压低至近乎沉寂，冰晶弹开瞬间立刻恢复全速声场。无音乐、无字幕。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=alpine-ski-run&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@wquguru](https://x.com/wquguru/status/2129784212362264751)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

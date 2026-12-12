@@ -1,40 +1,23 @@
-name: Creator Edit / Takedown Request (24h SLA)
-description: Request an immediate attribution update or full removal of a prompt entry.
-title: "[Takedown / Update]: "
-labels: ["takedown-request"]
+name: 'Remove content / 下架'
+description: 'Provide source and requested action; private evidence goes to support@plykit.ai.'
+title: '[takedown-request] '
 body:
-  - type: markdown
-    attributes:
-      value: |
-        Every community entry in this repository belongs to its original creator.
-        Verified creator requests are processed within **24 hours** across GitHub and Plykit.
-        You may also email `support@plykit.ai` directly.
   - type: input
-    id: entry_id
+    id: record
     attributes:
-      label: Entry ID or URL
-      placeholder: "e.g., prompts/flower-shop-walk.md"
+      label: 'Entry ID or file path / 条目或路径'
     validations:
       required: true
   - type: input
-    id: creator_handle
+    id: source
     attributes:
-      label: Your Creator Handle / Profile URL
-      placeholder: "https://x.com/yourhandle"
-    validations:
-      required: true
-  - type: dropdown
-    id: action
-    attributes:
-      label: Requested Action
-      options:
-        - Remove this entry completely
-        - Update attribution / credit link
-        - Update prompt text or metadata
+      label: 'Original source URL / 原始来源'
     validations:
       required: true
   - type: textarea
-    id: details
+    id: request
     attributes:
-      label: Additional Notes (optional)
-      placeholder: Any details to help us process your request cleanly.
+      label: 'Prompt, attribution/rights evidence or requested change / 内容、权利与请求'
+      description: 'For submissions include creator, license evidence, mode/inputs and separate preview/runnable evidence. Do not include private documents.'
+    validations:
+      required: true

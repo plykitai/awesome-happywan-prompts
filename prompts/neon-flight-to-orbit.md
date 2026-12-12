@@ -1,23 +1,17 @@
 # 45s Cyberpunk Future Shanghai Roof-Dive to Orbit
-> **45 秒赛博朋克未来上海天台纵跃冲向近地轨道**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒赛博朋克未来上海天台纵跃冲向近地轨道
 
-| Field | Value |
-|---|---|
-| **ID** | `neon-flight-to-orbit` |
-| **Origin** | Community Creator (@shitunote) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@shitunote](https://x.com/shitunote/status/2129118308989616544) |
-| **Mode** | `text-to-video` |
-| **Category** | `scifi` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `zh` |
-| **Published** | `2026-12-05` |
-| **Tags** | `cyberpunk`, `shanghai`, `zh`, `45s` |
+ID: `neon-flight-to-orbit` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: scifi, cyberpunk, shanghai, zh, 45s
+
+Creator: @shitunote · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 赛博朋克+星际追逐，高燃45秒一镜到底与高速快切结合，真实金属质感+霓虹光影：
@@ -31,8 +25,4 @@
 风格与要求：超高电影质感、真实金属反光与粒子特效、高速运镜（自由落体→隧道追逐→太空格斗）、角色全程一致（同一女主、战甲细节精准）、多语言台词清晰（日语+英语+中文）、情绪从冷酷到释放的微表情、画面文字准确渲染、光影与爆炸极致酷炫。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@shitunote](https://x.com/shitunote/status/2129118308989616544)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

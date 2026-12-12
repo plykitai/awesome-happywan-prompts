@@ -1,0 +1,72 @@
+Awesome HappyWan Prompts
+Creator-credited video prompts, local previews and portable Agent instructions. Full prompts work offline.
+
+README.md - English overview
+README.zh-CN.md - Chinese overview
+LICENSE - MIT code/originals
+ATTRIBUTION.md - source rights and creator ledger
+TAKEDOWN.md - 24h removal channel
+CONTRIBUTING.md - submission and verification
+scripts/build_readme.py --check - deterministic verification
+skills/happywan-prompts/SKILL.md - bilingual triggers and core instructions
+skills/happywan-prompts/references/01-five-modes-and-specs.md - detailed reference
+skills/happywan-prompts/references/02-45s-three-beat-pacing.md - detailed reference
+skills/happywan-prompts/references/03-audio-lipsync-and-bgm.md - detailed reference
+skills/happywan-prompts/references/04-ecommerce-and-precision-edit.md - detailed reference
+skills/happywan-prompts/references/5beat-and-3track-audio.md - detailed reference
+skills/happywan-prompts/references/endpoints-and-pricing.md - detailed reference
+skills/happywan-prompts/references/pitfalls-and-routing.md - detailed reference
+data/prompts.json - full distribution projection
+data/prompts.jsonl - one record per line
+data/prompts.schema.json - JSON Schema contract
+data/projection-notes.md - migration evidence boundaries
+prompts/plykit-solstice-perfume-i2v.md - Luxury Perfume Typography Lock (5s I2V · Verified 180 cr)
+prompts/plykit-solstice-perfume-r2v-montage.md - 3-Shot Luxury Perfume TVC Speed-Ramp (10s R2V · Verified 360 cr)
+prompts/plykit-saltflats-3ref-streamliner.md - 3-Reference Salt Flats Jet Streamliner (10s R2V · Verified 360 cr)
+prompts/plykit-alpine-wingsuit-30s-fpv.md - 30s/45s Zero-Cut Alpine Wingsuit FPV Chase (T2V)
+prompts/plykit-interrogation-dry-silence.md - 1970s Interrogation Room: Coin Pin & 1.5s Dead Silence (11s T2V)
+prompts/plykit-ecommerce-8to1-strip-ad.md - 8:1 E-Commerce Detail Strip to 15s Vertical Product Ad (R2V)
+prompts/plykit-flf-day-to-night-architecture.md - First/Last Frame Day-to-Dusk Architectural Hyperlapse (8s FLF)
+prompts/plykit-precision-edit-wardrobe-swap.md - Timestamped Precision Video Edit: Jacket & Lighting Swap (Edit)
+prompts/plykit-video-extend-seamless-twist.md - Seamless Video Extend: Continuing from Final Frame Action (Extend)
+prompts/plykit-zh-court-drama-45s-ots.md - 45s Chinese Period Drama OTS Reverse-Shot & 180° Axis Lock (T2V)
+prompts/plykit-bilingual-founder-explainer.md - 15s SaaS Product Founder Talking-Head Demo with @Audio1 Voice Lock (R2V)
+prompts/plykit-bgm-rhythm-cut-sneaker-ad.md - 12s Audio-Synced Sneaker Launch Cut Locked to @Audio1 BGM (R2V)
+prompts/graffiti-kid.md - Stylized 3D Vinyl-Toy Graffiti Kid in Monochrome City
+prompts/mech-at-the-intersection.md - 45s 9-Shot Downtown San Francisco Mech Battle (2.39:1)
+prompts/dinner-bill.md - Luxury-Commercial Parody Comedy: Dinner Bill Lecture
+prompts/wave-over-the-skyline.md - 45s Mega-Tsunami Coastal Disaster Blockbuster (14 Cuts)
+prompts/pink-headphones.md - Drowned Cavern Creature-Action Set Piece with @Image1
+prompts/last-storm.md - 36s New York Disaster Trailer Using Reference Anchor
+prompts/flower-shop-walk.md - 45s Zero-Cut Steadicam Flower Shop Walk (Glass Physics Lock)
+prompts/seventies-car-chase.md - 1971 Panavision 35mm American Crime Thriller Car Chase
+prompts/classroom-idol.md - 30s Japanese Classroom Solo Dance MV with Mixed-Media Crayon FX
+prompts/monster-handheld.md - 21s Handheld Found-Footage Kaiju City Attack
+prompts/frost-god.md - 45s Dark Fantasy Frost God Widescreen Action Sequence
+prompts/violin-on-tour.md - 45s 3-Reference Sony FX3 Documentary Violin Music Video
+prompts/golden-dragon-sheet.md - 45s Character-Sheet Locked Fantasy Sequence (NEFRA)
+prompts/dream-parachute.md - 45s Surreal Living-Room-to-Skydiving Dream Sequence (Turkish)
+prompts/yoruba-greeting.md - 5s Native Yoruba Mother-Daughter Dialogue Test
+prompts/upright-lake.md - 36s Continuous-Take Alpine Lake Adventure Comedy (No Dialogue)
+prompts/dragon-over-the-city.md - 45s One-Take Dragon Flight Over City (Ref-Locked)
+prompts/falcon-market-dive.md - 45s Nature-Doc Continuous Take: Peregrine Falcon Market Dive
+prompts/neon-flight-to-orbit.md - 45s Cyberpunk Future Shanghai Roof-Dive to Orbit
+prompts/robot-in-the-dust.md - 39s First-Person POV Kaiju/Mech Dusty Battlefield (Zero BGM)
+prompts/monster-commute.md - 45s Polite 100m Kaiju Commuting in a Tiny Necktie Comedy
+prompts/sandstorm-reunion.md - 25s Sandstorm Action Drama: Vault & Glaive Reactor Strike
+prompts/nine-second-portrait.md - 9s Frame-Exact 9:16 Extreme Close-Up Portrait Micro-Acting
+prompts/the-woollen-forecast.md - 45s Intercut Comedy: 1970s TV Weather Studio vs. Woollen World
+prompts/alpine-ski-run.md - 45s Vertical 9:16 High-Altitude Glacier Snowboard Action
+prompts/cast-interview.md - 45s Japanese TV Broadcast Two-Shot Cast Interview VTR
+prompts/giants-on-the-canal.md - 45s 9-Shot Overcast Tokyo-Bay Canal Mech Duel (Japanese)
+prompts/maternity-cover.md - 45s Police Interview Comedy with Character Reference Lock
+prompts/beatbox-in-the-spray.md - 31s Audio-Locked Surreal Beatbox Anthem MV (@Audio1 Sync)
+prompts/the-perfect-delivery.md - 45s ARRI Alexa 35 European Luxury Fashion Commercial
+prompts/sword-dance-at-kiyomizu.md - 45s Edo-Period Kyoto Kiyomizu-dera Stage Sword Dance (Japanese)
+prompts/a-red-paper-boat.md - 45s Ground-Level Documentary One-Take Following a Red Paper Boat
+prompts/gym-mirror-side-bends.md - 10s Vertical 9:16 Gym Mirror Fitness Reference Video
+prompts/jogging-past-the-brownstones.md - 24s Continuous-Take Brownstone Street Jogging Tracking Shot
+prompts/the-day-before-the-wedding.md - 15s Vertical 9:16 Handheld 5-Shot Barbershop Short
+prompts/midnight-flame.md - 10s Crimson-Haired Anime Character Action Scene
+prompts/death-on-the-dance-floor.md - 14s 4-Shot Garden Wedding Night Scene (Script-Format Prompt)
+prompts/a-daisy-for-death.md - 15s 4-Shot Golden-Backlight Hospital Garden Drama

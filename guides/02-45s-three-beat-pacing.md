@@ -54,3 +54,7 @@ When feeding a character turnaround sheet (`2×2` or `3×3` grid) or white-backg
 - **用固定物理参照物锁死 180° 轴线**：别写「甲在左、乙在右」，改成「雕花木窗在东侧、长桌居中，甲背窗而坐、乙面窗而坐」，正反打（OTS）绝不跳轴。
 - **破除「AI 慢动作漂浮感」**：明确要求 `24fps` 正常实拍速度 + 动作中段硬切（Hard cut on action）+ 局部变速（Speed-ramp），严禁通篇 `slow push-in`。
 - **多宫格定妆照排雷**：首行必写「仅提取人物外貌与服饰，严禁保留四宫格分割线、灰底棚拍背景或静止摆拍姿势」。
+
+## Current integration boundary / 当前集成边界
+
+Edit and Extend source videos have a 30s server probe cap (Edit 30s); Edit inherits source duration/aspect. Extend accepts no image/audio references or aspect_ratio override. Historical credit examples are not a current quote: confirm the live quote before submission. See the installed SKILL.md for async_sla and audio_contract.

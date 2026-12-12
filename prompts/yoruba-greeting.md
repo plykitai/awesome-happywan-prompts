@@ -1,30 +1,20 @@
 # 5s Native Yoruba Mother-Daughter Dialogue Test
-> **5 秒约鲁巴语母女原生对白语言能力实测**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+5 秒约鲁巴语母女原生对白语言能力实测
 
-| Field | Value |
-|---|---|
-| **ID** | `yoruba-greeting` |
-| **Origin** | Community Creator (@Boluwatifeolad7) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@Boluwatifeolad7](https://x.com/Boluwatifeolad7/status/2129700929729376559) |
-| **Mode** | `text-to-video` |
-| **Category** | `talking-head` |
-| **Duration / Aspect** | `5s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-06` |
-| **Tags** | `multilingual`, `yoruba`, `dialogue`, `5s` |
+ID: `yoruba-greeting` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: talking-head, multilingual, yoruba, dialogue, 5s
+
+Creator: @Boluwatifeolad7 · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 a woman speaks to her daughter in yoruba and asks "how are you my child"
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@Boluwatifeolad7](https://x.com/Boluwatifeolad7/status/2129700929729376559)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

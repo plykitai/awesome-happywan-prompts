@@ -1,23 +1,17 @@
 # 30s Japanese Classroom Solo Dance MV with Mixed-Media Crayon FX
-> **30 秒日式教室偶像独舞 MV（实拍+蜡笔涂鸦特效）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+30 秒日式教室偶像独舞 MV（实拍+蜡笔涂鸦特效）
 
-| Field | Value |
-|---|---|
-| **ID** | `classroom-idol` |
-| **Origin** | Community Creator (@Naonekozamurai) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@Naonekozamurai](https://x.com/Naonekozamurai/status/2129529184385126715) |
-| **Mode** | `reference-to-video` |
-| **Category** | `animation` |
-| **Duration / Aspect** | `30s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `ja` |
-| **Published** | `2026-12-06` |
-| **Tags** | `music-video`, `mixed-media`, `ja`, `r2v` |
+ID: `classroom-idol` · Mode: `reference-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: animation, music-video, mixed-media, ja, r2v
+
+Creator: @Naonekozamurai · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 30秒、24fps。图1（idol4K.jpg）を人物参照に使用。窓から柔らかな光が入る教室で、アイドルがカメラの向こうの一人に語りかけるように歌って踊る、フォトリアルなソロダンスMV。本人が指で作ったハートにクレヨンの線が走り、つま先が床に触れると落書きの花が咲く。最初の一拍から最後のウィンクまで、振り付けが可愛い手描き演出を引き起こす。
@@ -66,8 +60,4 @@ idol4K.jpgは全15カットを通じた主人公の外見の基準とする。�
 盛り上がるほど画面の縁を華やかにし、中央には瞳、笑顔、指の形が読める余白を残す。出演は主人公ひとり。全編を通してフォトリアルな人物と教室に、手描きの装飾だけを重ねる。文字、字幕、ロゴ、透かし、強い点滅、カメラ揺れ、グリッチ、煙、炎、爆発は入れない。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@Naonekozamurai](https://x.com/Naonekozamurai/status/2129529184385126715)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

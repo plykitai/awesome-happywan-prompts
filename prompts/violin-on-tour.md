@@ -1,27 +1,19 @@
 # 45s 3-Reference Sony FX3 Documentary Violin Music Video
-> **45 秒三图参考索尼 FX3 纪实小提琴巡演 MV**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒三图参考索尼 FX3 纪实小提琴巡演 MV
 
-| Field | Value |
-|---|---|
-| **ID** | `violin-on-tour` |
-| **Origin** | Community Creator (@CrazyKaomei) |
-| **Gallery Status** | Live in Plykit Gallery (`?prompt=` deep-link) |
-| **Author / Credit** | [@CrazyKaomei](https://x.com/CrazyKaomei/status/2129211787186937898) |
-| **Mode** | `reference-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-05` |
-| **Tags** | `3-ref`, `music-video`, `documentary`, `45s` |
+ID: `violin-on-tour` · Mode: `reference-to-video`
 
-## Visual Keyframe Poster
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, 3-ref, music-video, documentary, 45s
 
-[![45s 3-Reference Sony FX3 Documentary Violin Music Video](../assets/posters/violin-on-tour.webp)](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+Creator: @CrazyKaomei · [Source and rights](../ATTRIBUTION.md)
 
-## Full Verbatim Prompt
+Status: Blueprint · runnable catalog record
+
+![Preview: 45s 3-Reference Sony FX3 Documentary Violin Music Video](../assets/posters/violin-on-tour.webp)
+
+## Prompt / 提示词
 
 ```text
 @图1 @图2 @图3 16:9 ultra-realistic handheld documentary live-action music video, shot on Sony FX3 with 35mm f/1.8 lens, authentic optical depth of field, natural sunlight and twilight exposure, subtle organic film grain, zero CGI look. Native synchronized audio: exuberant, free-spirited upbeat 6/8 Celtic-nautical crossover solo violin performance (original joyful & triumphant melody with lively acoustic percussion, rhythmic crowd handclaps in street scenes, and natural mountain breeze/street ambience, tightly synced to every bow stroke; no speech or vocals). Strictly keep 100% the exact same handsome 22-year-old European male violinist from the three reference photos across all 7 shots: wavy dark-chestnut curls, clear blue-grey eyes (NO glasses, NO sunglasses), radiant warm smile, loose rolled-sleeve cream-white linen shirt, dark charcoal high-waisted pleated wide-leg trousers, and worn amber-brown wooden violin. Anatomically accurate violin resting on left collarbone and natural expressive bowing. No subtitles, no text, no watermarks.
@@ -41,8 +33,4 @@
 00:40–00:45 | Shot 7 (Triumphant Finale — Cheering Square & Radiant Smile): Smooth pull-back in the glowing twilight plaza as onlookers clap and celebrate around him; he leans into one soaring, triumphant final high note, lifts his bow cleanly into the air on the final resonant chord, laughs softly catching his breath, and looks straight into the lens with a radiant, free-spirited smile.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (reference-to-video) →](https://plykit.ai/happy-wan/prompts?prompt=violin-on-tour&utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@CrazyKaomei](https://x.com/CrazyKaomei/status/2129211787186937898)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

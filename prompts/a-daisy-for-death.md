@@ -1,23 +1,17 @@
 # 15s 4-Shot Golden-Backlight Hospital Garden Drama
-> **15 秒 4 镜黄昏逆光医院花园剧情片（剧本格式）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+15 秒 4 镜黄昏逆光医院花园剧情片（剧本格式）
 
-| Field | Value |
-|---|---|
-| **ID** | `a-daisy-for-death` |
-| **Origin** | Community Creator (@PJaccetturo) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@PJaccetturo](https://x.com/PJaccetturo/status/2129977593625784754) |
-| **Mode** | `text-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `15s` · `21:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-07` |
-| **Tags** | `screenplay-format`, `golden-hour`, `drama`, `15s` |
+ID: `a-daisy-for-death` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, screenplay-format, golden-hour, drama, 15s
+
+Creator: @PJaccetturo · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 [DEATH - SHOW ME - P1 SC2-A - EXT. HOSPITAL GARDEN, LATE AFTERNOON, GOLDEN BACKLIGHT - THE FLOWER - 15s - 4 SHOTS, 
@@ -52,8 +46,4 @@ SOUND: <light breeze through the leaves>, <distant birdsong>, <faint hospital ai
 STRICTLY EXCLUDE: no other people; no Death speaking; no jaw or skull animation beyond the written head lift; no scythe in his hands; no beanie removed; no extra flowers picked or held; no second daisy; no readable text anywhere; no repeated camera angle; no crossing the axis; no duplicated characters; no frozen opening frame.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@PJaccetturo](https://x.com/PJaccetturo/status/2129977593625784754)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

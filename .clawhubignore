@@ -1,0 +1,8 @@
+.git/
+.github/
+scripts/
+assets/
+data/
+prompts/
+__pycache__/
+*.pyc

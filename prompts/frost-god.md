@@ -1,23 +1,17 @@
 # 45s Dark Fantasy Frost God Widescreen Action Sequence
-> **45 秒暗黑奇幻冰霜战神宽银幕史诗打斗**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒暗黑奇幻冰霜战神宽银幕史诗打斗
 
-| Field | Value |
-|---|---|
-| **ID** | `frost-god` |
-| **Origin** | Community Creator (@bmx_ai13) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@bmx_ai13](https://x.com/bmx_ai13/status/2129209861837902157) |
-| **Mode** | `text-to-video` |
-| **Category** | `scifi` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-05` |
-| **Tags** | `dark-fantasy`, `action`, `45s` |
+ID: `frost-god` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: scifi, dark-fantasy, action, 45s
+
+Creator: @bmx_ai13 · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 Create a 45-second ultra-cinematic, photorealistic dark fantasy action sequence in widescreen 16:9 aspect ratio, 24 FPS, with 4K-level visual detail, AAA video game cinematic quality, realistic physics, dynamic camera choreography, and spectacular elemental ice magic.
@@ -193,8 +187,4 @@ No dialogue, no narration, no subtitles, no text, no logos, no watermarks.
 Avoid character morphing, inconsistent armor, changing weapons, duplicated limbs, floating weapons, rubbery movements, cartoonish effects, excessive bloom, flickering textures, unnatural camera movement, and abrupt environmental changes.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@bmx_ai13](https://x.com/bmx_ai13/status/2129209861837902157)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

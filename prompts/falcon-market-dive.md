@@ -1,23 +1,17 @@
 # 45s Nature-Doc Continuous Take: Peregrine Falcon Market Dive
-> **45 秒自然纪录片风格游隼俯冲集市一镜到底**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒自然纪录片风格游隼俯冲集市一镜到底
 
-| Field | Value |
-|---|---|
-| **ID** | `falcon-market-dive` |
-| **Origin** | Community Creator (@AITutorZone) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957) |
-| **Mode** | `text-to-video` |
-| **Category** | `cinematic` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `en` |
-| **Published** | `2026-12-06` |
-| **Tags** | `nature-doc`, `one-take`, `aerial`, `45s` |
+ID: `falcon-market-dive` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: cinematic, nature-doc, one-take, aerial, 45s
+
+Creator: @AITutorZone · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 FORMAT: 45-second single continuous take, no cuts, 16:9, photorealistic live-action nature-documentary cinematography mixed with FPV drone footage. One unbroken camera move from start to end.
@@ -40,8 +34,4 @@ AUDIO: high-altitude wind, the falcon's sharp cry at 00:05, a rising roar of win
 AVOID: cuts, changing bird species or color, extra wings, morphing feathers, a cartoon look, text, logos, watermarks.
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@AITutorZone](https://x.com/AITutorZone/status/2129585019492638957)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

@@ -1,0 +1,12 @@
+{
+  "repo": "awesome-happywan-prompts",
+  "title": "Awesome HappyWan Prompts",
+  "skills": [
+    "happywan-prompts"
+  ],
+  "model_path": "happy-wan",
+  "guide_slug": "happywan-prompt-guide-2026",
+  "entries": true,
+  "summary_en": "Creator-credited video prompts, local previews and portable Agent instructions. Full prompts work offline.",
+  "summary_zh": "带原作者署名的视频提示词、本地预览与可安装 Agent 技能，完整提示词可离线使用。"
+}

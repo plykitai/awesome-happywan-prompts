@@ -1,23 +1,17 @@
 # 45s Edo-Period Kyoto Kiyomizu-dera Stage Sword Dance (Japanese)
-> **45 秒江户初期京都清水寺悬空木舞台剑舞（日语）**
 
-[![Run on Plykit](https://img.shields.io/badge/Run_with_HappyWan-Plykit.ai-E04A26?style=for-the-badge)](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
+45 秒江户初期京都清水寺悬空木舞台剑舞（日语）
 
-| Field | Value |
-|---|---|
-| **ID** | `sword-dance-at-kiyomizu` |
-| **Origin** | Community Creator (@mi7_crypto) |
-| **Gallery Status** | Community Text Recipe (paste into Plykit HappyWan Studio) |
-| **Author / Credit** | [@mi7_crypto](https://x.com/mi7_crypto/status/2130121079175934252) |
-| **Mode** | `text-to-video` |
-| **Category** | `vfx-action` |
-| **Duration / Aspect** | `45s` · `16:9` · `720p` |
-| **Native Audio** | `On (0 extra cr)` |
-| **Language** | `ja` |
-| **Published** | `2026-12-08` |
-| **Tags** | `period-action`, `swordplay`, `ja`, `45s` |
+ID: `sword-dance-at-kiyomizu` · Mode: `text-to-video`
 
-## Full Verbatim Prompt
+Role: content_social_creators · Task: video_multi_step_flows
+Output: `video_clip_storyboard` · Tags: vfx-action, period-action, swordplay, ja, 45s
+
+Creator: @mi7_crypto · [Source and rights](../ATTRIBUTION.md)
+
+Status: Blueprint · execution availability unverified
+
+## Prompt / 提示词
 
 ```text
 【舞台｜昔の京都・清水寺】
@@ -40,8 +34,4 @@
 ・カット13の最後は、暗い木の軒と白い豪雨を背にして口づけを交わす二人のシルエット。風に持ち上がっていた十二単の重い裾が、濡れた板へゆっくり落ちる。
 ```
 
----
-
-- **Try interactively on Plykit:** [Run HappyWan (text-to-video) →](https://plykit.ai/happy-wan/prompts?utm_source=github&utm_medium=prompt_file&utm_campaign=awesome-happywan-prompts)
-- **Original Post / Credit:** [@mi7_crypto](https://x.com/mi7_crypto/status/2130121079175934252)
-- **Takedown / Update:** Creator of this prompt? [Open a 24h Takedown / Edit Request](../.github/ISSUE_TEMPLATE/takedown-request.yml) or email `support@plykit.ai`.
+## Notes / 说明

@@ -1,75 +1,23 @@
-name: Submit a HappyWan Prompt
-description: Share a verified HappyWan or HappyWan Prime prompt with full creator credit.
-title: "[Prompt]: "
-labels: ["prompt-submission"]
+name: 'Submit a prompt / 投稿'
+description: 'Provide source and requested action; private evidence goes to support@plykit.ai.'
+title: '[submit-prompt] '
 body:
   - type: input
-    id: title
+    id: record
     attributes:
-      label: Short Title
-      placeholder: e.g., 45s One-Take Flower Shop Steadicam Walk
-    validations:
-      required: true
-  - type: dropdown
-    id: mode
-    attributes:
-      label: HappyWan Mode
-      options:
-        - text-to-video
-        - image-to-video
-        - first-last-frame
-        - reference-to-video
-        - edit-video
-        - extend-video
-    validations:
-      required: true
-  - type: dropdown
-    id: category
-    attributes:
-      label: Category
-      options:
-        - ecommerce
-        - cinematic
-        - animation
-        - scifi
-        - talking-head
-        - comedy-story
-        - vfx-action
-        - precision-edit
+      label: 'Entry ID or file path / 条目或路径'
     validations:
       required: true
   - type: input
-    id: author
+    id: source
     attributes:
-      label: Creator Handle
-      placeholder: "@creator"
-    validations:
-      required: true
-  - type: input
-    id: source_url
-    attributes:
-      label: Original Public Post URL
-      placeholder: "https://x.com/creator/status/..."
-    validations:
-      required: true
-  - type: input
-    id: specs
-    attributes:
-      label: Duration, Resolution & Audio
-      placeholder: "e.g., 15s · 720p · 16:9 · Native Audio On"
+      label: 'Original source URL / 原始来源'
     validations:
       required: true
   - type: textarea
-    id: prompt
+    id: request
     attributes:
-      label: Full Verbatim Prompt
-      description: Paste the complete, reproducible prompt text.
+      label: 'Prompt, attribution/rights evidence or requested change / 内容、权利与请求'
+      description: 'For submissions include creator, license evidence, mode/inputs and separate preview/runnable evidence. Do not include private documents.'
     validations:
       required: true
-  - type: checkboxes
-    id: confirm
-    attributes:
-      label: Attribution Confirmation
-      options:
-        - label: This prompt was publicly shared by the credited creator (or is my own original work).
-          required: true
